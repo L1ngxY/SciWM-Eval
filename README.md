@@ -1,37 +1,51 @@
-# SciWM-Eval
+# SciWM-Eval: World Models for Scientific Discovery
 
-**Qualifying World Models for Scientific Discovery**
+**SciWM-Eval: Qualifying World Models for Scientific Discovery**
 
-面向科学发现的世界模型资格判定、证据审计与双赛道基准。SciWM-Eval 从科学状态和动力学或响应算子出发，检查模型针对什么发现对象、引导何种行动、如何依据返回证据更新模型，以及怎样通过分离验证支撑发现主张。
+**SciWM-Eval：面向科学发现的世界模型资格判定与评测**
 
-[Paper (PDF)](paper/SciWM-Eval-2026-12-07.pdf) · [Sci-Bench](benchmark/Sci-Bench.md) · [Evaluation protocol](benchmark/SciWM-Eval.md) · [Corpus and data](data/README.md) · [Thematic index](data/THEMATIC-INDEX.md) · [References](REFERENCES.md) · [BibTeX](data/references.bib)
+SciWM-Eval defines the evidence a world model needs to support a scientific discovery claim. This repository accompanies the research article and provides **Sci-Bench**, a two-track benchmark for source-anchored evidence auditing and controlled diagnostic experiments.
 
-SciWM-Eval defines a two-stage qualification framework and applies it through four comparative case studies and **Sci-Bench**, a two-track benchmark for assessing scientific-discovery evidence. The Discovery-Capability Atlas records the operations that the evidence supports and the scope of each claim.
+[Paper (PDF)](paper/SciWM-Eval-2026-12-07.pdf) · [Figures](figures/README.md) · [Sci-Bench](benchmark/Sci-Bench.md) · [Data](data/README.md) · [References](REFERENCES.md) · [BibTeX](data/references.bib)
 
-## Sci-Bench
-
-| Track | Benchmark | Results |
-| --- | --- | --- |
-| 1 · [Source-Anchored Evidence](benchmark/atlas-corpus-177/README.md) | 177 questions, 855 page-located excerpts, and 2,529 judgments across 17 criteria | 99 studies meet the candidate definition and one (AMASE, WM-085) meets all six discovery requirements in the reported packet audit. [Summary](benchmark/atlas-corpus-177/reported/atlas-summary.json) |
-| 2 · [Controlled Diagnostic](benchmark/discovery-data/README.md) | D1 mechanism recovery, D2 separated validation, and D3 chronological holdout on 10,001 EMPS measurements | [Simulation results](benchmark/discovery-data/generated/simulation-results.json) · [EMPS results](benchmark/discovery-data/generated/emps-results.json) |
-
-The [reproduction guide](benchmark/Sci-Bench.md#reproduce-the-reported-analyses) rebuilds the Track 1 report from saved responses and reruns Track 2 and the archived baseline locally.
+---
 
 ## Overview
 
-- [Qualification](#qualification)
-- [Modeling approaches](#modeling-approaches)
-- [Discovery-Capability Atlas](#discovery-capability-atlas)
-- [Corpus and archived audit](#corpus-and-archived-audit)
-- [Comparative case studies](#comparative-case-studies)
-- [Archived corpus baseline](#archived-corpus-baseline)
-- [Discussion and design principles](#discussion-and-design-principles)
 - [Repository layout](#repository-layout)
-- [Citation and release status](#citation-and-release-status)
+- [Qualification and evidence framework](#qualification-and-evidence-framework)
+- [Research themes](#research-themes)
+  - [Concepts and perspectives](#concepts-and-perspectives)
+  - [Dynamics and simulation](#dynamics-and-simulation)
+  - [Equation discovery](#equation-discovery)
+  - [Causality and perturbations](#causality-and-perturbations)
+  - [Digital twins](#digital-twins)
+  - [Autonomous experimentation](#autonomous-experimentation)
+  - [Molecular and biological design](#molecular-and-biological-design)
+  - [Scientific agents](#scientific-agents)
+- [Comparative case studies](#comparative-case-studies)
+- [Data and evaluation](#data-and-evaluation)
+- [Sci-Bench](#sci-bench)
+- [Citation](#citation)
+- [Contributing](#contributing)
 
-## Qualification
+---
 
-A candidate represents a **scientific state** and implements a **dynamics or response operator** for at least one evaluated scientific query. Discovery qualification adds four linked elements for a concrete claim.
+## Repository layout
+
+| Path | Contents |
+| --- | --- |
+| [`paper/`](paper/README.md) | Manuscript PDF and buildable LaTeX source |
+| [`figures/`](figures/README.md) | Seven figures in manuscript order |
+| [`benchmark/`](benchmark/Sci-Bench.md) | Sci-Bench evidence packets, diagnostics, reported outputs, and evaluation protocol |
+| [`data/`](data/README.md) | Machine-readable evidence tables, thematic index, provenance, and bibliography |
+| [`scripts/`](scripts/) | Benchmark runners, report generation, and archive checks |
+| [`REFERENCES.md`](REFERENCES.md) | Numbered list of the 199 manuscript references |
+| [`CITATIONS.md`](CITATIONS.md) · [`CITATION.cff`](CITATION.cff) | BibTeX for individual references and citation metadata for SciWM-Eval |
+
+## Qualification and evidence framework
+
+Stage 1 identifies candidates that represent a **scientific state** and implement a **dynamics or response operator** for an evaluated scientific query. Stage 2 checks four additional elements for the discovery claim.
 
 1. A named discovery object.
 2. A model-guided scientific action or inference.
@@ -40,17 +54,75 @@ A candidate represents a **scientific state** and implements a **dynamics or res
 
 [![Two-stage qualification and claim evaluation](figures/02-system-qualification.png)](figures/02-system-qualification.png)
 
-## Modeling approaches
+The Discovery-Capability Atlas records forward modeling, intervention extrapolation, mechanism recovery, and discovery utility. It also records the discovery object, update target, and loop type. The [evaluation protocol](benchmark/SciWM-Eval.md) defines the six claim gates, eight modeling components, and a reporting template.
 
-The [modeling component framework](benchmark/SciWM-Eval.md#2-record-the-model-components) identifies eight inspectable elements spanning state, operators, priors, interventions, hypotheses, uncertainty, revision, and validation. It connects predictive surrogates, symbolic recovery, perturbation models, digital twins, autonomous laboratories, and scientific agents. See the [field genealogy](figures/01-field-genealogy.png) and [mechanism evidence tests](figures/03-mechanism-evidence-tests.png).
+## Research themes
 
-## Discovery-Capability Atlas
+The entries below introduce the eight themes in Appendix A. The [complete thematic index](data/THEMATIC-INDEX.md) covers all 177 corpus records with study IDs, manuscript reference numbers, source links, and BibTeX.
 
-The Atlas records four categorical operations: **forward modeling**, **intervention extrapolation**, **mechanism recovery**, and **discovery utility**. It adds three descriptors for source-level assessment: discovery object, update target, and loop type. Six claim gates specify what evidence each scientific claim requires. The [evaluation protocol](benchmark/SciWM-Eval.md) includes the gate criteria and a reusable reporting template. See also the [update-target figure](figures/04-update-targets.png).
+### Concepts and perspectives
 
-## Corpus and archived audit
+- **WM-143** From Observation to Insight: Mechanistic World Models and the Quest for Autonomous Discovery · `2026` · [Reference 1](REFERENCES.md#ref-1) · [Paper](<https://doi.org/10.48550/arXiv.2607.12474>) · [BibTeX](CITATIONS.md#cite-posner_observation_2026)
+- **WM-146** Nobel Turing Challenge: creating the engine for scientific discovery · `2021` · [Reference 99](REFERENCES.md#ref-99) · [Paper](<https://doi.org/10.1038/s41540-021-00189-3>) · [BibTeX](CITATIONS.md#cite-kitano_nobel_2021)
+- **WM-148** Automated Scientific Discovery: From Equation Discovery to Autonomous Discovery Systems · `2026` · [Reference 101](REFERENCES.md#ref-101) · [Paper](<https://doi.org/10.1007/s10994-025-06955-2>) · [BibTeX](CITATIONS.md#cite-kramer_automated_2026)
 
-The 2026-09-19 freeze contains **177 publication records** (WM-001 through WM-177) and **1,062 record–gate entries**. The evidence-directed sample includes empirical systems, methodological evaluations, conceptual papers, and perspectives. Of the gate entries, 378 across 63 records use generic inherited audit descriptions. The [data guide](data/README.md) covers interpretation, provenance, and joins. Appendix A groups the 177 records into [eight research themes](data/THEMATIC-INDEX.md). The paper cites 22 additional sources for context.
+[All 8 records](data/THEMATIC-INDEX.md#a1-concepts-and-perspectives-8)
+
+### Dynamics and simulation
+
+- **WM-095** Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators · `2021` · [Reference 3](REFERENCES.md#ref-3) · [Paper](<https://doi.org/10.1038/s42256-021-00302-5>) · [BibTeX](CITATIONS.md#cite-lu_learning_2021)
+- **WM-096** Fourier Neural Operator for Parametric Partial Differential Equations · `2021` · [Reference 4](REFERENCES.md#ref-4) · [Paper](<https://doi.org/10.48550/arXiv.2010.08895>) · [BibTeX](CITATIONS.md#cite-li_fourier_2021)
+- **WM-049** PDEBench: An Extensive Benchmark for Scientific Machine Learning · `2022` · [Reference 61](REFERENCES.md#ref-61) · [Paper](<https://doi.org/10.52202/068431-0117>) · [BibTeX](CITATIONS.md#cite-takamoto_pdebench_2022)
+
+[All 26 records](data/THEMATIC-INDEX.md#a2-dynamics-and-simulation-26)
+
+### Equation discovery
+
+- **WM-093** Discovering governing equations from data by sparse identification of nonlinear dynamical systems · `2016` · [Reference 15](REFERENCES.md#ref-15) · [Paper](<https://doi.org/10.1073/pnas.1517384113>) · [BibTeX](CITATIONS.md#cite-brunton_discovering_2016)
+- **WM-031** Discovering physical laws with parallel symbolic enumeration · `2026` · [Reference 8](REFERENCES.md#ref-8) · [Paper](<https://doi.org/10.1038/s43588-025-00904-8>) · [BibTeX](CITATIONS.md#cite-ruan_discovering_2026)
+- **WM-162** Fast and principled equation discovery from chaos to climate · `2026` · [Reference 92](REFERENCES.md#ref-92) · [Paper](<https://doi.org/10.48550/arXiv.2604.11929>) · [BibTeX](CITATIONS.md#cite-zhang_fast_2026)
+
+[All 31 records](data/THEMATIC-INDEX.md#a3-equation-discovery-31)
+
+### Causality and perturbations
+
+- **WM-098** Toward Causal Representation Learning · `2021` · [Reference 16](REFERENCES.md#ref-16) · [Paper](<https://doi.org/10.1109/JPROC.2021.3058954>) · [BibTeX](CITATIONS.md#cite-scholkopf_toward_2021)
+- **WM-119** Inferring causation from time series in Earth system sciences · `2019` · [Reference 133](REFERENCES.md#ref-133) · [Paper](<https://doi.org/10.1038/s41467-019-10105-3>) · [BibTeX](CITATIONS.md#cite-runge_inferring_2019)
+- **WM-002** Extrapolation Guarantees for Perturbation Modeling Under the Additive Latent Shift Assumption · `2026` · [Reference 5](REFERENCES.md#ref-5) · [Paper](<https://doi.org/10.48550/arXiv.2504.18522>) · [BibTeX](CITATIONS.md#cite-kugelgen_extrapolation_2026)
+
+[All 28 records](data/THEMATIC-INDEX.md#a4-causality-and-perturbations-28)
+
+### Digital twins
+
+- **WM-068** A digital twin for real-time biodiversity forecasting with citizen science data · `2026` · [Reference 11](REFERENCES.md#ref-11) · [Paper](<https://doi.org/10.1038/s41559-025-02966-3>) · [BibTeX](CITATIONS.md#cite-ovaskainen_digital_2026)
+- **WM-111** A probabilistic graphical model foundation for enabling predictive digital twins at scale · `2021` · [Reference 96](REFERENCES.md#ref-96) · [Paper](<https://doi.org/10.1038/s43588-021-00069-0>) · [BibTeX](CITATIONS.md#cite-kapteyn_probabilistic_2021)
+- **WM-069** A Continual Validation, Updating, and Decision-Making Framework for Self-Adaptive Digital Twins: A Case Study in Additive Manufacturing · `2026` · [Reference 151](REFERENCES.md#ref-151) · [Paper](<https://doi.org/10.48550/arXiv.2607.18164>) · [BibTeX](CITATIONS.md#cite-chen_continual_2026)
+
+[All 17 records](data/THEMATIC-INDEX.md#a5-digital-twins-17)
+
+### Autonomous experimentation
+
+- **WM-085** Real-time experiment-theory closed-loop interaction for autonomous materials science · `2025` · [Reference 66](REFERENCES.md#ref-66) · [Paper](<https://doi.org/10.1126/sciadv.adu7426>) · [BibTeX](CITATIONS.md#cite-liang_real-time_2025)
+- **WM-092** An autonomous laboratory for the accelerated synthesis of inorganic materials · `2023` · [Reference 13](REFERENCES.md#ref-13) · [Paper](<https://doi.org/10.1038/s41586-023-06734-w>) · [BibTeX](CITATIONS.md#cite-szymanski_autonomous_2023)
+- **WM-102** A mobile robotic chemist · `2020` · [Reference 69](REFERENCES.md#ref-69) · [Paper](<https://doi.org/10.1038/s41586-020-2442-2>) · [BibTeX](CITATIONS.md#cite-burger_mobile_2020)
+
+[All 31 records](data/THEMATIC-INDEX.md#a6-autonomous-experimentation-31)
+
+### Molecular and biological design
+
+- **WM-100** Scaling deep learning for materials discovery · `2023` · [Reference 9](REFERENCES.md#ref-9) · [Paper](<https://doi.org/10.1038/s41586-023-06735-9>) · [BibTeX](CITATIONS.md#cite-merchant_scaling_2023)
+- **WM-101** Highly accurate protein structure prediction with AlphaFold · `2021` · [Reference 33](REFERENCES.md#ref-33) · [Paper](<https://doi.org/10.1038/s41586-021-03819-2>) · [BibTeX](CITATIONS.md#cite-jumper_highly_2021)
+- **WM-121** Clustering predicted structures at the scale of the known protein universe · `2023` · [Reference 182](REFERENCES.md#ref-182) · [Paper](<https://doi.org/10.1038/s41586-023-06510-w>) · [BibTeX](CITATIONS.md#cite-barrio-hernandez_clustering_2023)
+
+[All 21 records](data/THEMATIC-INDEX.md#a7-molecular-and-biological-design-21)
+
+### Scientific agents
+
+- **WM-021** ATLAS: Active Theory Learning for Automated Science · `2026` · [Reference 12](REFERENCES.md#ref-12) · [Paper](<https://doi.org/10.48550/arXiv.2606.12386>) · [BibTeX](CITATIONS.md#cite-elteto_atlas_2026)
+- **WM-086** The Automation of Science · `2009` · [Reference 194](REFERENCES.md#ref-194) · [Paper](<https://doi.org/10.1126/science.1165620>) · [BibTeX](CITATIONS.md#cite-king_automation_2009)
+- **WM-112** Mathematical discoveries from program search with large language models · `2024` · [Reference 29](REFERENCES.md#ref-29) · [Paper](<https://doi.org/10.1038/s41586-023-06924-6>) · [BibTeX](CITATIONS.md#cite-romera-paredes_mathematical_2024)
+
+[All 15 records](data/THEMATIC-INDEX.md#a8-scientific-agents-15)
 
 ## Comparative case studies
 
@@ -63,47 +135,67 @@ The 2026-09-19 freeze contains **177 publication records** (WM-001 through WM-17
 
 [![Evidence pathways across the four comparative cases](figures/05-case-evidence-pathways.png)](figures/05-case-evidence-pathways.png)
 
-Across the cases, candidate prioritization calls for separated validation of the selected object. Informative interventions discriminate between explanations or reduce uncertainty that matters to the next decision. The feedback target determines what the loop establishes, and the validation test follows the discovery object. See Section 6 of the [paper](paper/SciWM-Eval-2026-12-07.pdf).
+## Data and evaluation
 
-## Archived corpus baseline
-
-| Claim family | Positive archived labels | Share |
-| --- | ---: | ---: |
-| Forward modeling | 149 / 177 | 84.2% |
-| Intervention modeling | 117 / 177 | 66.1% |
-| Mechanism modeling | 27 / 177 | 15.3% |
-| Digital-twin status | 12 / 20 applicable | 60.0% |
-| Discovery utility | 107 / 177 | 60.5% |
-| Prospective discovery | 9 / 177 | 5.1% |
-
-Claim families overlap. Counts reflect historical labels in this corpus. The four source-level interpretations retain their original archived labels for these calculations. The [sensitivity results](data/composition-sensitivity.csv) report the nested subsets of 177, 160, 158, and 155 records.
-
-Run the corpus checks and reproduce the tables with Python 3.10+ and its standard library.
-
-~~~bash
-python scripts/recompute-sensitivity.py
-python scripts/recompute-sensitivity.py --output-dir results
-~~~
-
-## Discussion and design principles
-
-Specify the discovery object and update target, use discriminating interventions for intervention and mechanism claims, state the support boundary and uncertainty, insulate final validation from candidate generation and selection, and retain an auditable evidence trail. See Section 8 of the [paper](paper/SciWM-Eval-2026-12-07.pdf).
-
-## Repository layout
-
-| Path | Contents |
+| Resource | Coverage and use |
 | --- | --- |
-| [paper/](paper/README.md) | Manuscript PDF and buildable LaTeX source |
-| [figures/](figures/README.md) | Seven previews matching the manuscript |
-| [benchmark/](benchmark/Sci-Bench.md) | Sci-Bench packets, diagnostic tasks, reported outputs, and evaluation protocol |
-| [data/](data/README.md) | Evidence tables, corpus and thematic indices, bibliography, and computed results |
-| [scripts/](scripts/) | Benchmark runners, report generation, corpus checks, and sensitivity analysis |
-| [REFERENCES.md](REFERENCES.md) · [CITATIONS.md](CITATIONS.md) | Numbered reference list and entry-level BibTeX |
-| [CITATION.cff](CITATION.cff) | Citation metadata for this manuscript snapshot |
+| [Archived literature ledger](data/README.md#archived-corpus-baseline) | 177 records and 1,062 record–gate entries. Use the [sensitivity tables](data/composition-sensitivity.csv) to inspect the effect of the four nested corpus subsets. |
+| [Source-anchored packets](benchmark/atlas-corpus-177/README.md) | One claim-level question per study. Use the WM study ID to join the frozen packet IDs to the current [manuscript reference numbers](data/references.csv). |
+| [Controlled diagnostic data](benchmark/discovery-data/README.md) | Seed-based synthetic splits for D1 and D2, plus a chronological holdout on measured EMPS data for D3. |
+| [Bibliography](REFERENCES.md) | 199 manuscript references, including 177 corpus records and 22 background references. |
 
-## Citation and release status
+The archived ledger records the original broad gate judgments. The packet audit applies named criteria to supplied excerpts. The distinction matters when comparing the counts shown in Figure 6.
 
-Cite *SciWM-Eval: Qualifying World Models for Scientific Discovery* (2026-12-07) using the [citation metadata](CITATION.cff). The author roles and affiliations appear in the manuscript’s Contributions section.
+## Sci-Bench
 
-Repository organization follows the [EduWM companion repository](https://github.com/wxx827/EduWM).
+| Track | Evaluation unit | Reported results |
+| --- | --- | --- |
+| 1 · [Source-Anchored Evidence](benchmark/atlas-corpus-177/README.md) | 177 questions, 855 page-located excerpts, and 2,529 judgments across 17 criteria | 99 packets support the candidate definition. One supports all six discovery requirements (AMASE, WM-085). [Reported summary](benchmark/atlas-corpus-177/reported/atlas-summary.json) |
+| 2 · [Controlled Diagnostic](benchmark/discovery-data/README.md) | D1 mechanism recovery, D2 separated validation, and D3 holdout prediction from 10,001 EMPS measurements | [D1 and D2 simulation results](benchmark/discovery-data/generated/simulation-results.json) · [D3 EMPS results](benchmark/discovery-data/generated/emps-results.json) |
+
+[![Sci-Bench packet-grounded audit](figures/06-scibench-audit.png)](figures/06-scibench-audit.png)
+
+The [Sci-Bench guide](benchmark/Sci-Bench.md#reproduce-the-reported-analyses) provides local commands to rebuild the Track 1 report from saved responses, rerun the Track 2 diagnostics, and recompute the archived baseline.
+
+## Citation
+
+Cite the December 2026 manuscript when using the framework, corpus, or benchmark. The full contributor list appears in the manuscript’s Contributions section and in the [GitHub citation metadata](CITATION.cff).
+
+```bibtex
+@misc{wei2026sciwmeval,
+  title  = {{SciWM-Eval}: Qualifying World Models for Scientific Discovery},
+  author = {Wei, Jingxuan and
+            Zhu, Junnan and
+            Tian, Lixu and
+            Wu, Xiaoming and
+            Yu, Bihui and
+            Gu, Shujun and
+            Sun, Yifei and
+            Qin, Xiaotian and
+            Wang, Jiaxing and
+            Tan, Song and
+            Fu, Jiahao and
+            Liu, Yuwen and
+            Liang, Daojun and
+            Tang, Cheng and
+            Li, Siyuan and
+            Dong, Jie and
+            Xu, Yuhang and
+            Liao, Yanghaoyu and
+            Ji, Ruolin and
+            Kong, Hanlin and
+            Guo, Zheng and
+            Liu, Xiaohan and
+            Guo, Yang},
+  year   = {2026},
+  month  = dec,
+  url    = {https://github.com/L1ngxY/SciWM-Eval}
+}
+```
+
+## Contributing
+
+For a citation, corpus entry, or benchmark correction, please [open an issue](https://github.com/L1ngxY/SciWM-Eval/issues) or [submit a pull request](https://github.com/L1ngxY/SciWM-Eval/pulls). Include the WM study ID or task ID, the paper or file link, and the page, figure, table, or metric that supports the change.
+
+Repository organization draws on [EduWM](https://github.com/wxx827/EduWM).
 
