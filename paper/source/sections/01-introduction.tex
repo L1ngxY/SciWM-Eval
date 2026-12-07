@@ -1,0 +1,74 @@
+\section{Introduction}
+\label{sec:intro}
+
+Scientific discovery changes an evidence-based account of the world. Beyond accurate prediction, scientists infer unobserved states, compare explanations, design interventions, and revise assumptions when evidence conflicts with expectation \cite{posner_observation_2026}. Artificial intelligence supports each of these activities: learned systems forecast physical fields and approximate solutions to partial differential equations \cite{raissi_physics-informed_2019,lu_learning_2021,li_fourier_2021}, predict perturbation responses \cite{kugelgen_extrapolation_2026,jiang_learning_2026}, recover symbolic laws \cite{xiangrui_kong_blade_2026,ruan_discovering_2026}, propose material or protein candidates \cite{merchant_scaling_2023,dauparas_robust_2022}, synchronize digital twins \cite{ovaskainen_digital_2026}, and select experiments \cite{elteto_atlas_2026,szymanski_autonomous_2023}. These capabilities motivate the concept of \emph{scientific world models}---domain representations that answer queries about system behavior \cite{posner_observation_2026}---yet the label leaves unspecified which scientific claim a given representation supports.
+
+Research in this area develops along four interacting lines: simulation and surrogate modeling \cite{backgroundwm011}, equation and mechanism discovery \cite{brunton_discovering_2016,posner_observation_2026}, perturbation and causal modeling \cite{scholkopf_toward_2021}, and digital twins with autonomous laboratories \cite{backgroundwm050}. Foundation models and scientific agents connect these lines through shared representations, retrieval, tool use, and orchestration \cite{backgroundwm040,backgroundwm041,legacywm095,boiko_autonomous_2023}. Figure~\ref{fig:field-genealogy} traces how these four research lines develop and converge over time.
+
+\begin{figure}[tbp]
+
+\centering
+
+\includegraphics[width=\linewidth]{fig01-field-genealogy.pdf}
+
+\caption{Development and convergence of the four primary lines underlying scientific world models. Representative methods and systems appear by approximate year across simulation and surrogate modeling, equation and mechanism discovery, perturbation and causal modeling, and digital twins with autonomous laboratories, with foundation models and agents forming a cross-cutting connector layer.}
+
+\Description{A chronological tree traces four interacting development lines from early foundations to recent scientific world-model systems: simulation and surrogates, equation and mechanism discovery, perturbation and causal modeling, and digital twins with autonomous laboratories. Foundation models and agents connect the four branches near the top.}
+
+\label{fig:field-genealogy}
+
+\end{figure}
+
+Prediction enables discovery without constituting it. A model forecasts trajectories without recovering a reusable mechanism \cite{liu_kepler_2026,posner_observation_2026}, ranks perturbations without identifying causal effects outside stated structural assumptions \cite{kugelgen_extrapolation_2026,scholkopf_toward_2021}, or optimizes experiments without revising its scientific representation \cite{backgroundwm050}. Likewise, a digital twin stays synchronized with a physical system without yielding a novel result. The central problem is qualification: what links model capability, scientific action, evidence-driven updating, and validation to warrant a discovery claim?
+\par
+
+Here, \emph{scientific discovery} denotes a model-guided process that produces or revises a scientifically meaningful object and subjects the result to an appropriate test. That object is a material, molecule, function, empirical regularity, equation, mechanism, or theory. Across diverse pathways, every discovery claim requires either a tested proposal or a validated revision of scientific representation.
+
+Existing literature examines neighboring technical areas through distinct units of analysis. Studies of scientific language models, foundation models, agents, and automated science focus on representation and workflow integration \cite{backgroundwm034,backgroundwm040,backgroundwm041,backgroundwm043,legacywm095}. Work on physics-informed learning and neural operators addresses physical consistency, approximation, and generalization \cite{backgroundwm011}. Perturbation-modeling studies evaluate response prediction, whereas digital-twin frameworks foreground validation, uncertainty, synchronization, and deployment. Self-driving laboratory studies examine experimental automation and infrastructure \cite{backgroundwm044,backgroundwm050}. Conceptual analyses separate predictive performance from reusable mechanisms \cite{posner_observation_2026}, and clinical world-model frameworks separate functional capabilities from clinical evidence standards. Because these lines of work adopt incompatible evidence boundaries, they do not support direct claim-level comparison.
+
+Primary studies exhibit the same boundary problem. Labels such as \emph{world model}, \emph{digital twin}, \emph{mechanism discovery}, and \emph{autonomous scientist} group together systems with distinct states, operators, intervention interfaces, update targets, and validation regimes \cite{liu_kepler_2026,luan_ph-dreamer_2026,boiko_autonomous_2023,szymanski_autonomous_2023,posner_observation_2026}. A shared discovery vocabulary conflates predictive accuracy, retrospective perturbation benchmarks, closed-loop optimization, and prospective validation, obscuring whether a system proposes, tests, updates, or explains a result.
+
+A claim-level qualification framework connects definitions and methods directly to evidential requirements (Table~\ref{tab:review-gap}). Each study specifies its scientific operation, discovery object, update target, and validation boundary, enabling comparison across heterogeneous scientific objectives without forcing diverse systems onto a universal leaderboard.
+
+\begin{table}[tbp]
+\caption{Primary focus of neighboring research traditions and the gap addressed in this study.}
+\label{tab:review-gap}
+\centering
+\WMTableSetup
+\begin{tabularx}{\linewidth}{@{}M{.25\linewidth}M{.355\linewidth}X@{}}
+\toprule
+\WMTableHeader
+\textbf{Research tradition} & \textbf{What it contributes} & \textbf{Cross-tradition comparison needed} \\
+\midrule
+Scientific foundation models and agents~\cite{backgroundwm040,backgroundwm041} & Representations, tool use, \textbf{workflow orchestration}, and domain~applications & Which scientific operation receives \textbf{direct~validation}? \\
+Physics-informed learning and surrogates~\cite{backgroundwm011} & Predictive structure, \textbf{physical consistency}, and numerical~performance & When does consistency warrant \textbf{mechanism or discovery~claims}? \\
+Perturbation and causal modeling~\cite{scholkopf_toward_2021} & Changed-condition prediction, \textbf{causal assumptions}, and~support & Which interventions transfer \textbf{beyond the tested~regime}? \\
+Digital twins and autonomous laboratories~\cite{backgroundwm050} & Synchronization, experiment selection, execution, and~\textbf{feedback} & What \textbf{scientific content updates} from evidence, and what discovery passes~validation? \\
+SciWM-Eval (this~study) & Discovery objects, update targets, loop types, \textbf{claim gates}, and \textbf{Sci-Bench~tasks} & What qualifies and differentiates \textbf{discovery~claims}? \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Beyond the baseline state and operator required of any candidate world model, a defensible scientific-discovery claim aligns four claim-level elements---yielding six qualification elements in total: the proposed discovery object, the model-guided operation, the loop-driven update to named model content, and separated validation. Predictive accuracy, agent autonomy, or physical feedback alone does not establish this alignment. To operationalize this standard, we introduce \emph{SciWM-Eval} alongside \emph{Sci-Bench}, a two-track benchmark dataset with four contributions. First, a working definition establishes the six evidential commitments of a \emph{scientific-discovery world model}. Second, the Discovery-Capability Atlas maps specific claims to their required evidence. Third, \emph{Sci-Bench} couples 177 source-anchored literature packets (855 page-located excerpts and 2,529 atomic condition checks) with three controlled diagnostic tasks spanning 600 synthetic worlds and a 10,001-row physical positioning record. Fourth, four comparative cases distinguish major discovery pathways, while empirical evaluation contrasts coarse archived coding across the frozen 177-record corpus against packet-grounded qualification and controlled mechanism and validation ablations.
+
+Figure~\ref{fig:system-qualification} outlines the two-stage evaluation logic of SciWM-Eval. Candidate qualification requires a scientific state, an operator, and at least one evaluated scientific query. Claim evaluation then tests a specific claim by checking that every required component is exposed and validated; not passing a claim-specific gate leaves candidate status intact.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{fig02-system-qualification.pdf}
+\caption{Two-stage qualification and claim evaluation. Stage~1 requires a scientific state, a dynamics or response operator, and at least one evaluated scientific query. Stage~2 evaluates a study--claim pair against claim-specific components and evidence; a non-pass at Stage~2 retains candidate status without admitting the broader claim.}
+\Description{A two-stage flow diagram first checks whether a scientific system contains a state, operator, and evaluated query, then checks whether a selected claim exposes and validates all claim-specific evidence components.}
+\label{fig:system-qualification}
+\end{figure}
+
+This study addresses four research questions:
+
+\begin{enumerate}[topsep=0pt,itemsep=0pt,parsep=0pt]
+  \item What distinguishes a scientific-discovery world model from a scientific predictor or workflow component?
+  \item Which discovery objects, modeling approaches, update targets, and evidence loops connect world modeling to scientific discovery?
+  \item {\interlinepenalty=10000 How do source-verified cases, coarse archived gate profiles, packet-grounded \emph{Sci-Bench} audits, and controlled diagnostic tasks separate operational capabilities from qualified discovery?\par}
+  \item What normative design and reporting principles follow from this framework, and which qualification questions remain open under current evidence?
+\end{enumerate}
+\par
+
+Sections~\ref{sec:concept}--\ref{sec:atlas} develop the theoretical and audit framework: Section~\ref{sec:concept} establishes the working definition and qualification criteria, Section~\ref{sec:methods} maps modeling approaches onto an eight-component architectural vector, and Section~\ref{sec:atlas} formalizes the Discovery-Capability Atlas. Section~\ref{sec:review-protocol} introduces the \emph{Sci-Bench} dataset, its source-anchored and diagnostic tracks, and the evaluation protocol. Sections~\ref{sec:cases} and \ref{sec:evidence} present the empirical results---applying source-level qualification to four comparative cases in Section~\ref{sec:cases} and reporting archived baselines, packet-grounded \emph{Sci-Bench} audits, and controlled diagnostic experiments in Section~\ref{sec:evidence}---before Section~\ref{sec:definition-outlook} synthesizes design principles, limitations, and conclusions.

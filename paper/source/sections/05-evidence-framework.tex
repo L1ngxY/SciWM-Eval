@@ -1,0 +1,101 @@
+\section{Evidence Framework}
+\label{sec:atlas}
+
+\subsection{Audit Objective and Unit}
+
+Within SciWM-Eval, $\mathbf{x}_i$ in Section~\ref{sec:methods} catalogs which architectural components a system exposes, whereas the Discovery-Capability Atlas specifies which component conditions and test settings validate a concrete scientific claim. Its unit of evaluation is a publication-level record assessed against a predefined claim family $(i,c)$: a single record supports forward simulation, remains below the mechanism gate, and still guides experiment selection. Section~\ref{sec:review-protocol} specifies the \emph{Sci-Bench} dataset and evaluation protocol across both archived coding and packet-grounded tasks, and Section~\ref{sec:cases} demonstrates full source-level qualification and descriptor coding on individual studies.
+
+Because scientific objectives differ in their objects, operations, and validation requirements, the Atlas omits any universal score: a low mechanism profile leaves a surrogate's predictive utility intact, and high decision utility does not establish a governing law. Each audit retains supported scientific operations while excluding claims that outrun the evidence.
+
+\subsection{Qualification and Operation Profiles}
+
+The candidate-model criterion in Section~\ref{sec:concept} defines system qualification rather than historical corpus inclusion. For an operational model, the Atlas specifies a four-dimensional categorical operation profile
+\begin{equation}
+\mathbf{A}_i=(A_i^F,A_i^I,A_i^M,A_i^D),
+\end{equation}
+where $F$ denotes forward modeling, $I$ intervention extrapolation, $M$ mechanism recovery, and $D$ discovery utility. Each entry $A_i^k$ records categorically whether operation $k$ is supported or not established rather than assigning a continuous score, drawing on a claim-dependent subset of the eight components in Section~\ref{sec:methods} (Table~\ref{tab:atlas-operations}). Forward modeling centers on state, operator, uncertainty, and validation; intervention adds an explicit changed condition and support boundary; mechanism recovery requires executable structure and a protocol-defined discriminating test; and discovery utility tests whether model outputs alter an evaluated scientific decision, experiment, synchronization loop, or representation revision.
+
+\begin{table}[tbp]
+\caption{Scientific operations represented in the Atlas.}
+\label{tab:atlas-operations}
+\centering
+\WMTableSetup
+\begin{tabularx}{\linewidth}{@{}M{.185\linewidth}M{.27\linewidth}M{.195\linewidth}X@{}}
+\toprule
+\WMTableHeader
+\textbf{Operation} & \textbf{Scientific question} & \textbf{Primary components} & \textbf{Boundary retained} \\
+\midrule
+Forward~$F$ & What follows from the \textbf{current~state}? & $s,d,p,u,v$ & Prediction holds within \textbf{tested~support} \\
+Intervention~$I$ & What changes under a \textbf{specified~action}? & $s,d,\iota,u,v$ & Changed-condition prediction \textbf{does not establish causal~identification} \\
+Mechanism~$M$ & What \textbf{structure explains} the~behavior? & $s,d,p,h,u,r,v$ & Interpretability \textbf{does not establish identifiability or~falsification} \\
+Discovery utility~$D$ & Which \textbf{action, experiment, or revision} advances~inquiry? & $s,d,\iota,h,u,r,v$ & Decision utility \textbf{does not guarantee a validated novel~result} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Objects, Updates, and Loops}
+
+Operation profiles specify what a system does without identifying what it discovers or what returning evidence modifies. Complete qualification therefore adds three categorical descriptors---applied in Section~\ref{sec:cases} to individual cases: the \emph{discovery object} (candidates, phenomena, laws, mechanisms, theories, or computational constructions), the \emph{update target} (state, parameters, policy, candidate set, hypothesis weights, or scientific structure---encompassing symbolic relations and causal graphs), and the \emph{loop type} across four recurring families (computational search or simulation, physical experimentation, continuous monitoring, or epistemic hypothesis discrimination).
+\par
+
+These descriptors separate systems that share identical operation profiles. A materials optimizer and an active theory learner both exhibit discovery utility, yet the optimizer updates an acquisition policy whereas the theory learner retrains and reselects competing mechanisms \cite{elteto_atlas_2026}. Likewise, a digital twin and an autonomous laboratory both close real-world loops, yet the twin synchronizes state whereas the laboratory executes physical interventions \cite{ovaskainen_digital_2026,szymanski_autonomous_2023}. Because their scientific meaning depends on the evaluated target claim, all three descriptors remain strictly categorical.
+
+Figure~\ref{fig:update-targets} contrasts four primary update targets: state estimates, parameters, decision policies, and represented structure. A policy update modifies the action-selection rule itself---selecting a new action under a fixed rule does not constitute a policy update---whereas structural revision alters represented variables or relations and requires a source-located account of that change. Candidate-set updates and hypothesis reweighting form distinct targets alongside these four types.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{fig06-update-levels.pdf}
+\caption{Targets of evidence-driven updating. State assimilation updates the estimated state; parameter updating refits coefficients within a fixed functional form; policy updating modifies the action-selection rule; and structural revision alters represented variables, relations, or topology, as illustrated across data assimilation \cite{backgroundwm089}, experimental optimization, and hypothesis-ensemble retraining \cite{elteto_atlas_2026}. Candidate-set updates and hypothesis reweighting constitute distinct targets, and every resulting claim requires object-specific validation.}
+\Description{A four-part schematic contrasts state assimilation, parameter updating, policy updating, and structural revision, with a side legend identifying elements held fixed or changed.}
+\label{fig:update-targets}
+\end{figure}
+
+\subsection{Claim Gates and Evidence Levels}
+
+For claim family $c$, the binary mask $\mathbf{m}_c\in\{0,1\}^4$ selects relevant operations from $\mathbf{A}_i$ rather than individual components. In a full source audit, the evidence ledger $q_{i,c,j}$ records the source location, observed evidence, required condition, and verification status for condition $j$, and $\Phi_c(\mathbf{A}_i)$ projects $\mathbf{A}_i$ onto the operations selected by $\mathbf{m}_c$ without weighting. An applicable claim passes its evidence gate when every required condition in Table~\ref{tab:claim-gates} holds:
+\begin{equation}
+G_{i,c}=1 \quad\Longleftrightarrow\quad \bigwedge_{j\in\mathcal{J}_c} q_{i,c,j}=\text{supported}.
+\end{equation}
+The archived export encodes non-passes as \emph{no} and out-of-scope claims as \emph{not applicable}; because archived rationales do not populate every $q_{i,c,j}$ entry, this formal conjunction defines the standard for source-level reassessment rather than certifying every historical label. The resulting claim-level audit object is
+\begin{equation}
+\mathcal{A}^{\mathrm{claim}}_{i,c}=\bigl(G_{i,c},\Phi_c(\mathbf{A}_i)\bigr).
+\end{equation}
+When $G_{i,c}=0$, the claim remains unsupported while the underlying operation profile $\mathbf{A}_i$ stays intact. Because archived \emph{no} labels group contrary evidence with missing or unreported evidence, non-pass counts do not measure scientific failure.
+
+\begin{table}[tbp]
+\caption{Claim-specific evidence criteria and unsupported inferences.}
+\label{tab:claim-gates}
+\centering
+\WMTableSetup
+\begin{tabularx}{\linewidth}{@{}M{.195\linewidth}M{.425\linewidth}X@{}}
+\toprule
+\WMTableHeader
+\textbf{Claim} & \textbf{Minimum evidence gate} & \textbf{Unsupported inference} \\
+\midrule
+Forward~simulator & Scientific state, operator, and \textbf{out-of-sample~validation} & \textbf{In-sample fit} treated as supported~simulation \\
+Intervention~model & Changed condition, support boundary, and \textbf{intervention-specific~validation} & \textbf{Observational conditioning} treated as intervention~validity \\
+Mechanism~model & \textbf{Executable structure} and a protocol-defined \textbf{discriminating evidence~route} & \textbf{Interpretability} treated as mechanism~discovery \\
+Digital~twin & \textbf{Specific real-system link}, \textbf{continuing updates}, and real-system~validation & \textbf{Generic domain model} treated as a digital~twin \\
+Discovery~utility & \textbf{Tested effect} on experiment choice, decision value, synchronization, or~revision & \textbf{Workflow integration} treated as demonstrated~utility \\
+Prospective~discovery & Model-guided proposal \textbf{before separated validation} of a named object with \textbf{auditable~novelty} & \textbf{Optimization or retrospective fit} treated as~discovery \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Rather than demanding every test route simultaneously, the mechanism gate admits any protocol-verified discriminating route paired with an executable candidate structure:
+\begin{equation}
+M=H_{\mathrm{exec}}\;\land\;\bigl(T_{\mathrm{independent\ recovery}}\lor T_{\mathrm{intervention/ablation}}\lor T_{\mathrm{necessity/sufficiency}}\lor T_{\mathrm{competing\ mechanism}}\bigr),
+\end{equation}
+where the inspected full text substantiates the chosen route, as in executable symbolic recovery and dynamical identifiability studies \cite{brunton_discovering_2016,pan_recovering_2026}. Reporting a symbolic expression, attention map, correlated feature, or post hoc interpretation alone does not pass this gate.
+
+Archived capability labels S0--S6 summarize technical capability under the corpus coding rubric without governing corpus inclusion or certifying candidate or discovery qualification; S0 and S1 appear in the archive because the 177 records include conceptual and methodological studies.
+
+Evidence levels E1--E5 form a complementary protocol projection rather than a replacement for claim gates: E1 denotes preliminary validation; E2 a bounded proof of concept; E3 retrospective or benchmark validation under a complete protocol; E4 a heterogeneous union spanning prospective testing, verified real-system loops, blind evaluation, or other separated tests; and E5 independent replication that rules out major alternative explanations. Temporal, data, selection, team, and setting separation constitute distinct dimensions rather than interchangeable criteria.
+
+The prospective-discovery gate and E5 address distinct evidential questions. Prospective discovery tests whether a model-guided proposal precedes separated validation of a named object with auditable novelty, whereas E5 tests whether a result withstands independent replication and exclusion of competing explanations. Accordingly, a study passes prospective discovery at E4 without reaching E5: artifact discovery requires neither cross-laboratory replication nor mechanism recovery, and a non-pass reflects a missing novelty scope, proposal--validation link, or separation protocol. Conversely, an archived count of zero at E5 reflects that composite protocol threshold rather than an absence of external validation.
+
+\subsection{Archetypes and Audit Outputs}
+
+Combining these descriptors yields recurring discovery-capability archetypes: predictive surrogates pair $F$ with state or parameter updates \cite{takamoto_pdebench_2022,backgroundwm089}; intervention-response models pair $I$ with explicit changed conditions \cite{kugelgen_extrapolation_2026}; candidate generators pair $D$ with candidate-set or policy updates \cite{dauparas_robust_2022,pacesa_one-shot_2025}; and mechanism-recovery systems pair $M$ with executable structure \cite{brunton_discovering_2016}. Across loop-closing systems, closed-loop optimizers couple $D$ with physical execution and synchronized twins couple $F$ and $D$ with continuous monitoring \cite{szymanski_autonomous_2023,ovaskainen_digital_2026}, whereas theory-revising systems couple $M$ and $D$ with validated structural revision---a criterion distinct from reweighting a fixed hypothesis family.
+
+Archetypes represent recurring profiles rather than mutually exclusive bins: a single system spans multiple profiles or shifts archetype as validation deepens. Whereas a full Atlas audit specifies qualification status, operation profile, discovery object, update target, loop type, and claim-gate outcomes, the archived corpus release provides historical gate labels alongside separate capability ($S$) and evidence ($E$) descriptors without multiplying or combining them into a composite score.

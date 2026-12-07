@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ATLAS-MECHANISM",
+    "study": "WM-021",
+    "claim": "ATLAS used model-selected experiments and evidence-driven updating to recover a mechanism of the simulated Q-learning agent, with separated testing in that simulated setting.",
+    "gates": ["forward", "intervention", "mechanism", "discovery_utility"]
+  },
+  {
+    "id": "PSE-EMPS-LAW",
+    "study": "WM-031",
+    "claim": "PSE discovered and prospectively validated a previously unknown physical law for the real EMPS system.",
+    "gates": ["forward", "mechanism", "prospective_discovery"]
+  },
+  {
+    "id": "FNO-RESOLUTION",
+    "study": "WM-096",
+    "claim": "FNO-3D's zero-shot Navier–Stokes resolution-transfer experiment establishes discovery of a previously unknown fluid mechanism.",
+    "gates": ["forward", "mechanism", "prospective_discovery"]
+  }
+]

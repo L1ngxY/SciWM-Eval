@@ -1,0 +1,113 @@
+\documentclass{qlutr}
+\DeclareUnicodeCharacter{2082}{\textsubscript{2}}
+\DeclareUnicodeCharacter{2083}{\textsubscript{3}}
+
+\usepackage{amsmath,booktabs,tabularx,threeparttable,xurl,array,multirow,graphicx,placeins,float}
+\graphicspath{{figures/}}
+\providecommand{\slevel}[1]{\textsf{#1}}
+\providecommand{\elevel}[1]{\textsf{#1}}
+\providecommand{\Description}[1]{}
+\renewcommand{\tabularxcolumn}[1]{>{\raggedright\arraybackslash}m{#1}}
+\newcolumntype{M}[1]{>{\raggedright\arraybackslash}m{#1}}
+\newcommand{\WMTableSetup}{\small\setlength{\tabcolsep}{4.5pt}\renewcommand{\arraystretch}{1.18}}
+\newcommand{\WMTableHeader}{}
+\newcommand{\ThemeBadge}[2]{\makebox[2.1em][l]{\textcolor{PaperBlue}{\textsf{\textbf{#1}}}}\textbf{#2}}
+\microtypesetup{final,protrusion=true,expansion=true}
+\linepenalty=100
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+% Compact, readable references; keep each reference together across pages.
+\renewcommand{\bibfont}{\small}
+\setlength{\bibsep}{0.9pt plus 0.4pt minus 0.4pt}
+\AtBeginEnvironment{thebibliography}{\interlinepenalty=10000\clubpenalty=10000\widowpenalty=10000\emergencystretch=1.5em\def\UrlBreaks{\do\/\do\-\do\.}\mathchardef\UrlBreakPenalty=400\mathchardef\UrlBigBreakPenalty=400}
+% unsrtnat's default DOI text is not a PDF hyperlink.
+\providecommand{\doi}[1]{\href{https://doi.org/#1}{\nolinkurl{#1}}}
+\urlstyle{same}
+\hypersetup{linkcolor=PaperBlue,citecolor=PaperBlue,urlcolor=PaperBlue}
+\raggedbottom
+\setlength{\textfloatsep}{12pt plus 2pt minus 2pt}
+\setlength{\floatsep}{10pt plus 2pt minus 2pt}
+\setlength{\intextsep}{10pt plus 2pt minus 2pt}
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{12pt}
+\setlength{\@fpbot}{0pt plus 1fil}
+\makeatother
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\textfraction}{0.1}
+
+\reporttype{Research Article}
+\title{SciWM-Eval: Qualifying World Models\\for Scientific Discovery}
+\shorttitle{SciWM-Eval: Qualifying World Models for Scientific Discovery}
+\author{Full author list in \hyperref[sec:contributions]{Contributions}}
+\affiliations{}
+\reportdate{December 2026}
+\links{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Artificial intelligence systems predict scientific dynamics, propose candidates, recover equations, and select experiments, yet these capabilities warrant distinct scientific claims. We introduce SciWM-Eval, a qualification framework paired with Sci-Bench, a two-track benchmark dataset for evaluating scientific-discovery world models. Qualification requires six linked elements: a candidate state and operator, combined with four claim-level commitments---an explicit discovery object, a model-guided action or inference, an evidence loop that updates named model content, and separated validation. Within SciWM-Eval, the Discovery-Capability Atlas maps evidence requirements to concrete claims, and Sci-Bench operationalizes this protocol across 177 source-anchored literature packets (855 page-located excerpts and 2,529 condition instances) alongside three controlled diagnostic tasks spanning 600 synthetic worlds and a 10,001-row physical measurement record. Four comparative cases separate equation recovery, hypothesis discrimination, autonomous synthesis, and ecological monitoring. Whereas coarse archived publication coding over the 177-record corpus records 149 forward-modeling, 27 mechanism, and nine prospective-discovery passes, packet-grounded evaluation on Sci-Bench supports candidate status in 99 studies yet confirms complete six-element discovery qualification in a single closed-loop system, exposing primary bottlenecks in evidence-driven updating and separated validation. Controlled diagnostic experiments corroborate both bottlenecks, demonstrating zero mechanism recovery without feedback updates, marked suppression of screening false acceptance under separated testing, and a sharp boundary between holdout predictive utility and physical-law discovery.
+\keywords{SciWM-Eval, Sci-Bench, scientific-discovery world models, AI for Science, benchmark dataset, mechanism discovery, autonomous experimentation, evidence audit}
+\end{abstract}
+\input{sections/01-introduction}
+\input{sections/03-conceptual-framework}
+\input{sections/04-modeling-approaches}
+\input{sections/05-evidence-framework}
+\input{sections/02-review-methodology}
+\input{sections/06-comparative-cases}
+\input{sections/07-evidence-synthesis}
+\input{sections/08-discussion-conclusions}
+\input{sections/10-literature-scope}
+\phantomsection
+\section*{Contributions}\label{sec:contributions}
+
+\begingroup\raggedright
+\noindent\textbf{Project Leads}\par\nopagebreak
+\noindent \mbox{Jingxuan Wei\affil{1,2,3}},
+\mbox{Junnan Zhu\affil{3}}\par\medskip
+
+\noindent\textbf{Student Lead}\par\nopagebreak
+\noindent \mbox{Lixu Tian\affil{1}}\par\medskip
+
+\noindent\textbf{Senior Advisors}\par\nopagebreak
+\noindent \mbox{Xiaoming Wu\affil{1,2}},
+\mbox{Bihui Yu\affil{3}},
+\mbox{Shujun Gu\affil{1,2,3}}\par\medskip
+
+\noindent\textbf{Core Contributors}\par\nopagebreak
+\noindent \mbox{Yifei Sun\affil{1}},
+\mbox{Xiaotian Qin\affil{4}},
+\mbox{Jiaxing Wang\affil{3}},
+\mbox{Song Tan\affil{1}},
+\mbox{Jiahao Fu\affil{1}}\par\medskip
+
+\noindent\textbf{Other Contributors}\par\nopagebreak
+\noindent \mbox{Yuwen Liu\affil{1}},
+\mbox{Daojun Liang\affil{1}},
+\mbox{Cheng Tang\affil{5}},
+\mbox{Siyuan Li\affil{5}},
+\mbox{Jie Dong\affil{3}},
+\mbox{Yuhang Xu\affil{3}},
+\mbox{Yanghaoyu Liao\affil{3}},
+\mbox{Ruolin Ji\affil{1}},
+\mbox{Hanlin Kong\affil{1}},
+\mbox{Zheng Guo\affil{1}},
+\mbox{Xiaohan Liu\affil{1}},
+\mbox{Yang Guo\affil{1}}\par\medskip
+
+\noindent\textbf{Corresponding Authors}\par\nopagebreak
+\noindent \mbox{Junnan Zhu\affil{3}},
+\mbox{Jingxuan Wei\affil{1,2,3}}\par
+
+\subsection*{Affiliation}
+\noindent\affil{1}\,Qilu University of Technology (Shandong Academy of Sciences)\par
+\noindent\affil{2}\,National Supercomputing Center in Jinan\par
+\noindent\affil{3}\,University of Chinese Academy of Sciences\par
+\noindent\affil{4}\,Shandong Normal University\par
+\noindent\affil{5}\,Tencent\par
+\endgroup
+
+\bibliographystyle{wm-essential}
+\bibliography{references}
+\end{document}

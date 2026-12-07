@@ -1,0 +1,70 @@
+{
+  "version": "atlas-single-round-v1",
+  "conditions": {
+    "scientific_state": "Does the system represent scientifically interpretable states or quantities for the claimed task?",
+    "response_operator": "Does it implement a dynamics or response operator for at least one evaluated scientific query?",
+    "discovery_object": "Does the study identify a concrete object with a bounded scientific knowledge increment? Name the object and state what the evidence shows is newly established. Known-object recovery can qualify as recovery at that scope; do not infer real-world novelty.",
+    "model_guided_operation": "Did the state–operator model actually guide the operation or inference that produced or revised this object? Describe the observed link.",
+    "evidence_driven_update": "Did returned experimental or observational evidence change named model content for this claim? Identify what returned and what changed. A static model fit or a validation run by itself does not establish this link.",
+    "separated_validation": "Does the reported test validate the named object at the claimed scope, with final evidence separated from generation and selection as appropriate? Identify the separation actually documented.",
+    "out_of_sample_prediction": "Did the operator pass an out-of-sample predictive assessment relevant to this claim?",
+    "changed_condition": "Did the study explicitly change a condition and document the support boundary of that change?",
+    "intervention_validation": "Did the study validate predictions or responses specifically for the changed condition?",
+    "executable_structure": "Is the claimed mechanism represented as an executable structure?",
+    "discriminating_test": "Was an executable mechanism tested along at least one documented route that distinguishes plausible alternatives: independent recovery, intervention or ablation, necessity or sufficiency, or competing-mechanism comparison?",
+    "real_system_link": "Is the model tied to an identified real system?",
+    "continuing_updates": "Does that specific model continue to update from the real system?",
+    "real_system_validation": "Did a test validate this model against evidence from the real system?",
+    "tested_utility": "Did the study test a change in experiment choice, decision value, synchronization, or scientific revision attributable to using the model?",
+    "proposal_before_validation": "Did the model make its proposal for the identified object before it entered separated final validation?",
+    "auditable_novelty": "Does the packet document auditable novelty of this object at the claimed scientific scope?"
+  },
+  "candidate": [
+    "scientific_state",
+    "response_operator"
+  ],
+  "qualification": [
+    "scientific_state",
+    "response_operator",
+    "discovery_object",
+    "model_guided_operation",
+    "evidence_driven_update",
+    "separated_validation"
+  ],
+  "gates": {
+    "forward": [
+      "scientific_state",
+      "response_operator",
+      "out_of_sample_prediction"
+    ],
+    "intervention": [
+      "changed_condition",
+      "intervention_validation"
+    ],
+    "mechanism": [
+      "executable_structure",
+      "discriminating_test"
+    ],
+    "digital_twin": [
+      "real_system_link",
+      "continuing_updates",
+      "real_system_validation"
+    ],
+    "discovery_utility": [
+      "tested_utility"
+    ],
+    "prospective_discovery": [
+      "discovery_object",
+      "model_guided_operation",
+      "proposal_before_validation",
+      "auditable_novelty",
+      "separated_validation"
+    ]
+  },
+  "operations": {
+    "F": "forward",
+    "I": "intervention",
+    "M": "mechanism",
+    "D": "discovery_utility"
+  }
+}

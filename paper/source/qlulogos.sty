@@ -1,0 +1,200 @@
+% =====================================================================
+%  qlulogos.sty  --  Vector (TikZ) emblems & wordmarks for
+%     * Qilu University of Technology (Shandong Academy of Sciences)
+%     * National Supercomputing Center in Jinan
+%     * University of Chinese Academy of Sciences
+%
+%  NOTE: These are *stylised* vector emblems drawn from scratch in TikZ
+%  for the template.  They are NOT the official institutional logos.
+%  For formal publication, replace them with the official artwork, e.g.
+%      \renewcommand{\QLUEmblem}[1][1cm]{\includegraphics[height=#1]{logos/qlu.pdf}}
+% =====================================================================
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{qlulogos}[2026/11/01 v1.0 Vector emblems for QLU / NSCC-Jinan / UCAS]
+
+\RequirePackage{xcolor}
+\RequirePackage{graphicx}
+\RequirePackage{tikz}
+\usetikzlibrary{decorations.text,calc,shapes.geometric,arrows.meta,positioning,shadows.blur}
+
+% ---------------------------------------------------------------------
+%  Brand palette
+% ---------------------------------------------------------------------
+\definecolor{QLUBlue}{HTML}{0B3C8C}
+\definecolor{QLUDark}{HTML}{0A1F44}
+\definecolor{QLUSky}{HTML}{3A7BD5}
+\definecolor{QLUGold}{HTML}{D4A62A}
+\definecolor{NSCCTeal}{HTML}{00A6B8}
+\definecolor{NSCCDeep}{HTML}{073B6E}
+\definecolor{NSCCOrange}{HTML}{F28C28}
+\definecolor{UCASRed}{HTML}{B3121D}
+\definecolor{UCASDeep}{HTML}{6E0A10}
+\definecolor{UCASGold}{HTML}{E6B422}
+
+% ---------------------------------------------------------------------
+%  Helper: text along a circular arc
+%     \qlu@arctext{radius}{start}{end}{font}{text}
+% ---------------------------------------------------------------------
+\newcommand{\qlu@arctext}[5]{%
+  \path[decorate,decoration={text along path,text align=center,
+        text={|#4|#5}}] (#2:#1) arc[start angle=#2,end angle=#3,radius=#1];}
+
+% =====================================================================
+%  1. Qilu University of Technology -- blue seal, gear + open book
+% =====================================================================
+\newcommand{\qlu@draw@QLU}{%
+\begin{tikzpicture}[line join=round,line cap=round]
+  % outer seal
+  \fill[QLUBlue] (0,0) circle (2);
+  \draw[white,line width=0.9pt] (0,0) circle (1.93);
+  \fill[white] (0,0) circle (1.42);
+  \draw[QLUGold,line width=1.6pt] (0,0) circle (1.42);
+  \draw[QLUBlue,line width=0.5pt] (0,0) circle (1.32);
+  % ring text
+  \qlu@arctext{1.59}{195}{-15}{\fontsize{8.0}{9}\selectfont\sffamily\bfseries\color{white}}{QILU UNIVERSITY OF TECHNOLOGY}
+  \qlu@arctext{1.83}{203}{337}{\fontsize{6.6}{7}\selectfont\sffamily\bfseries\color{white}}{SHANDONG ACADEMY OF SCIENCES}
+  % separators (gold stars)
+  \foreach \a in {191,349}
+    \node[star,star points=5,star point ratio=2.4,fill=QLUGold,inner sep=0pt,
+          minimum size=5.5pt] at (\a:1.70) {};
+  % gear
+  \fill[QLUBlue] (0,0) circle (0.98);
+  \foreach \a in {0,30,...,330}
+    \fill[QLUBlue,rotate=\a,rounded corners=0.6pt] (-0.11,0.90) -- (-0.08,1.17) -- (0.08,1.17) -- (0.11,0.90) -- cycle;
+  \fill[white] (0,0) circle (0.76);
+  \draw[QLUGold,line width=0.8pt] (0,0) circle (0.70);
+  % rising sun
+  \fill[QLUGold] (0,0.30) circle (0.15);
+  \foreach \a in {20,50,...,170}
+    \draw[QLUGold,line width=0.9pt] (\a:0.22)++(0,0.30) -- ++(\a:0.12);
+  % open book
+  \fill[QLUBlue] (0,-0.46) .. controls (-0.18,-0.34) and (-0.36,-0.36) .. (-0.56,-0.42)
+        -- (-0.56,0.08) .. controls (-0.36,0.14) and (-0.18,0.12) .. (-0.02,0.02) -- cycle;
+  \fill[QLUBlue] (0,-0.46) .. controls (0.18,-0.34) and (0.36,-0.36) .. (0.56,-0.42)
+        -- (0.56,0.08) .. controls (0.36,0.14) and (0.18,0.12) .. (0.02,0.02) -- cycle;
+  \foreach \y in {-0.08,-0.18,-0.28}{
+    \draw[white,line width=0.35pt] (-0.48,\y+0.02) .. controls (-0.3,\y+0.06) and (-0.18,\y+0.04) .. (-0.07,\y-0.02);
+    \draw[white,line width=0.35pt] (0.48,\y+0.02) .. controls (0.3,\y+0.06) and (0.18,\y+0.04) .. (0.07,\y-0.02);}
+\end{tikzpicture}}
+
+% =====================================================================
+%  2. National Supercomputing Center in Jinan -- hexagon + processor
+% =====================================================================
+\newcommand{\qlu@draw@NSCC}{%
+\begin{tikzpicture}[line join=round,line cap=round]
+  \node[regular polygon,regular polygon sides=6,minimum size=4cm,inner sep=0pt,
+        rounded corners=7pt,top color=NSCCTeal,bottom color=NSCCDeep,
+        shading angle=20] at (0,0) {};
+  \node[regular polygon,regular polygon sides=6,minimum size=3.62cm,inner sep=0pt,
+        rounded corners=5pt,draw=white,draw opacity=.45,line width=0.6pt] at (0,0) {};
+  % orbit behind processor
+  \draw[NSCCOrange,line width=2.2pt,rotate around={18:(0,0.36)}] (0,0.36) ellipse (1.25 and 0.40);
+  \begin{scope}[shift={(0,0.36)}]
+    % circuit traces
+    \foreach \s in {1,-1}{
+      \draw[white,line width=0.7pt] (\s*0.73, 0.375) -- (\s*0.92, 0.375) -- (\s*1.12, 0.58);
+      \fill[white] (\s*1.12, 0.58) circle (0.06);
+      \draw[white,line width=0.7pt] (\s*0.73,-0.375) -- (\s*0.92,-0.375) -- (\s*1.12,-0.58);
+      \fill[white] (\s*1.12,-0.58) circle (0.06);
+      \draw[white,line width=0.7pt] (\s*0.125,0.73) -- (\s*0.125,0.86) -- (\s*0.34,1.06);
+      \fill[white] (\s*0.34,1.06) circle (0.06);}
+    % pins
+    \foreach \t in {-0.375,-0.125,0.125,0.375}{
+      \draw[white,line width=1.1pt] (\t,0.55) -- (\t,0.71);
+      \draw[white,line width=1.1pt] (\t,-0.55) -- (\t,-0.71);
+      \draw[white,line width=1.1pt] (0.55,\t) -- (0.71,\t);
+      \draw[white,line width=1.1pt] (-0.55,\t) -- (-0.71,\t);}
+    % die
+    \fill[white,rounded corners=3pt] (-0.55,-0.55) rectangle (0.55,0.55);
+    \fill[NSCCDeep,rounded corners=2pt] (-0.38,-0.38) rectangle (0.38,0.38);
+    \foreach \x in {-0.19,0,0.19}\foreach \y in {-0.19,0,0.19}
+      \fill[NSCCTeal] (\x,\y) circle (0.055);
+    \fill[NSCCOrange] (0,0) circle (0.075);
+  \end{scope}
+  % front part of the orbit (gives a 3-D wrap effect)
+  \begin{scope}
+    \clip (-2,-0.4) rectangle (0,0.25);
+    \draw[NSCCOrange,line width=2.2pt,rotate around={18:(0,0.36)}] (0,0.36) ellipse (1.25 and 0.40);
+  \end{scope}
+  \node[white,font=\fontsize{15}{16}\selectfont\sffamily\bfseries] at (0,-0.86) {NSCC};
+  \node[NSCCOrange,font=\fontsize{7.2}{8}\selectfont\sffamily\bfseries] at (0,-1.30) {J\,I\,N\,A\,N};
+\end{tikzpicture}}
+
+% =====================================================================
+%  3. University of Chinese Academy of Sciences -- red seal + atom
+% =====================================================================
+\newcommand{\qlu@draw@UCAS}{%
+\begin{tikzpicture}[line join=round,line cap=round]
+  \fill[UCASRed] (0,0) circle (2);
+  \draw[white,line width=0.9pt] (0,0) circle (1.93);
+  \fill[white] (0,0) circle (1.42);
+  \draw[UCASGold,line width=1.6pt] (0,0) circle (1.42);
+  \draw[UCASRed,line width=0.5pt] (0,0) circle (1.32);
+  \qlu@arctext{1.59}{195}{-15}{\fontsize{8.0}{9}\selectfont\sffamily\bfseries\color{white}}{UNIVERSITY OF CHINESE ACADEMY}
+  \qlu@arctext{1.83}{215}{325}{\fontsize{7.2}{8}\selectfont\sffamily\bfseries\color{white}}{OF SCIENCES {\textbullet} 1978}
+  \foreach \a in {191,349}
+    \node[star,star points=5,star point ratio=2.4,fill=UCASGold,inner sep=0pt,
+          minimum size=5.5pt] at (\a:1.70) {};
+  % atom
+  \begin{scope}[shift={(0,0.16)},scale=0.92]
+    \foreach \r in {0,60,120}
+      \draw[UCASRed,line width=1.7pt,rotate=\r] (0,0) ellipse (0.86 and 0.30);
+    \fill[UCASRed] (0,0) circle (0.14);
+    \fill[UCASGold] (0,0) circle (0.06);
+    \foreach \r/\t in {0/40,60/200,120/320}
+      \fill[UCASGold,rotate=\r] ({0.86*cos(\t)},{0.30*sin(\t)}) circle (0.075);
+  \end{scope}
+  \node[UCASRed,font=\fontsize{10}{11}\selectfont\sffamily\bfseries] at (0,-0.98) {UCAS};
+\end{tikzpicture}}
+
+% ---------------------------------------------------------------------
+%  Cache the drawings once (fast; still 100% vector when re-scaled)
+% ---------------------------------------------------------------------
+\newsavebox\qlu@box@QLU
+\newsavebox\qlu@box@NSCC
+\newsavebox\qlu@box@UCAS
+\newif\ifqlu@logos@ready
+\newcommand{\qlu@prepare@logos}{%
+  \ifqlu@logos@ready\else
+    \global\sbox\qlu@box@QLU{\qlu@draw@QLU}%
+    \global\sbox\qlu@box@NSCC{\qlu@draw@NSCC}%
+    \global\sbox\qlu@box@UCAS{\qlu@draw@UCAS}%
+    \global\qlu@logos@readytrue
+  \fi}
+\AtBeginDocument{\qlu@prepare@logos}
+
+% ---------------------------------------------------------------------
+%  Public emblem commands:   \QLUEmblem[<height>]  etc.
+% ---------------------------------------------------------------------
+\newcommand{\QLUEmblem}[1][1cm]{\resizebox{!}{#1}{\usebox\qlu@box@QLU}}
+\newcommand{\NSCCEmblem}[1][1cm]{\resizebox{!}{#1}{\usebox\qlu@box@NSCC}}
+\newcommand{\UCASEmblem}[1][1cm]{\resizebox{!}{#1}{\usebox\qlu@box@UCAS}}
+
+% ---------------------------------------------------------------------
+%  Wordmarks:  emblem + institution name
+% ---------------------------------------------------------------------
+\newcommand{\qlu@wordmark}[5][1.15cm]{%
+  \mbox{\raisebox{-.5\height}{#2}\hspace{0.5em}%
+  \raisebox{-.5\height}{\begin{tabular}{@{}l@{}}%
+    {\sffamily\bfseries\fontsize{9.6}{11}\selectfont\color{#5}%
+      \begin{tabular}[b]{@{}l@{}}#3\end{tabular}}\\[-1pt]%
+    {\sffamily\fontsize{6.6}{8}\selectfont\color{black!55}#4}%
+  \end{tabular}}}}
+\newcommand{\QLUWordmark}[1][1.15cm]{\qlu@wordmark[#1]{\QLUEmblem[#1]}%
+  {Qilu University\\of Technology}{SHANDONG ACADEMY OF SCIENCES}{QLUBlue}}
+\newcommand{\NSCCWordmark}[1][1.15cm]{\qlu@wordmark[#1]{\NSCCEmblem[#1]}%
+  {National Supercomputing\\Center in Jinan}{JINAN {\textbullet} SHANDONG {\textbullet} CHINA}{NSCCDeep}}
+\newcommand{\UCASWordmark}[1][1.15cm]{\qlu@wordmark[#1]{\UCASEmblem[#1]}%
+  {University of Chinese\\Academy of Sciences}{BEIJING {\textbullet} CHINA}{UCASRed}}
+
+% The three-institution banner used on the cover page
+\newcommand{\qlu@bannersep}{\hspace{1.1em}{\color{black!18}\rule[-0.6cm]{0.6pt}{1.2cm}}\hspace{1.1em}}
+\newcommand{\InstitutionBanner}[1][1.15cm]{%
+  \mbox{\QLUWordmark[#1]\qlu@bannersep\NSCCWordmark[#1]\qlu@bannersep\UCASWordmark[#1]}}
+
+% Tri-colour gradient rule (QLU blue -> NSCC teal -> UCAS red)
+\newcommand{\TriColorRule}[2][\linewidth]{%
+  \tikz[baseline=0pt]\shade[left color=QLUBlue,right color=UCASRed,middle color=NSCCTeal]
+     (0,0) rectangle (#1,#2);}
+
+\endinput

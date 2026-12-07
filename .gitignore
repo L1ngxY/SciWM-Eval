@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+/.pilot-model-cache/
+.env
+.env.*
+/results/
+/paper/source/main.pdf
+/paper/source/*.aux
+/paper/source/*.bbl
+/paper/source/*.blg
+/paper/source/*.log
+/paper/source/*.out
+/paper/source/*.fls
+/paper/source/*.fdb_latexmk
+/paper/source/*.synctex.gz
+

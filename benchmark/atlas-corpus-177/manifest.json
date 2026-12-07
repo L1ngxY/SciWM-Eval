@@ -1,0 +1,26 @@
+{
+  "items": 177,
+  "evidence_fragments": 855,
+  "condition_instances": 2529,
+  "question_origin": {
+    "title_scoped_question": 131,
+    "reported_result_anchor": 43,
+    "pilot_claim": 3
+  },
+  "evidence_scope": {
+    "pdf_excerpts": 125,
+    "limited_outcomes": 52
+  },
+  "questions_by_theme": {
+    "Concepts and perspectives": 8,
+    "Dynamics and simulation": 26,
+    "Causality and perturbations": 28,
+    "Equation discovery": 31,
+    "Molecular and biological design": 21,
+    "Digital twins": 17,
+    "Scientific agents": 15,
+    "Autonomous experimentation": 31
+  },
+  "source_pdf_index": "references-ordered-2026-12-06",
+  "reference_numbering": "2026-12-05 manuscript"
+}

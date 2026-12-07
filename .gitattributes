@@ -1,0 +1,10 @@
+* text=auto
+# The manifest identifies the byte-level corpus snapshot.
+data/*.csv -text
+/data/references.bib -text
+/paper/source/references.bib -text
+# Track 1 run configuration hashes identify the exact evaluator inputs.
+/benchmark/atlas-corpus-177/items.jsonl -text
+/benchmark/atlas-corpus-177/requests.jsonl -text
+/benchmark/atlas-corpus-177/response-schema.json -text
+/benchmark/atlas-corpus-177/rubric.json -text

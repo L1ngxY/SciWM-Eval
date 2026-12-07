@@ -1,0 +1,24 @@
+{
+  "rubric_version": "atlas-single-round-v1",
+  "cases": 177,
+  "candidate": {
+    "insufficient": 78,
+    "supported": 99
+  },
+  "discovery_qualification": {
+    "insufficient": 175,
+    "contradicted": 1,
+    "supported": 1
+  },
+  "unmet_conditions_across_cases": {
+    "scientific_state": 49,
+    "response_operator": 76,
+    "discovery_object": 150,
+    "model_guided_operation": 150,
+    "evidence_driven_update": 163,
+    "separated_validation": 165
+  },
+  "qualified_cases": [
+    "REF-066-WM-085"
+  ]
+}

@@ -1,0 +1,178 @@
+theme_id,theme,study_id,citation_key,reference_number
+A.1,Concepts and perspectives,WM-143,posner_observation_2026,1
+A.1,Concepts and perspectives,WM-144,wang_towards_2026,97
+A.1,Concepts and perspectives,WM-161,fan_medical_2026,98
+A.1,Concepts and perspectives,WM-146,kitano_nobel_2021,99
+A.1,Concepts and perspectives,WM-147,kitano_artificial_2016,100
+A.1,Concepts and perspectives,WM-148,kramer_automated_2026,101
+A.1,Concepts and perspectives,WM-149,pilania_machine_2021,102
+A.1,Concepts and perspectives,WM-150,pyzer-knapp_accelerating_2022,103
+A.2,Dynamics and simulation,WM-094,raissi_physics-informed_2019,2
+A.2,Dynamics and simulation,WM-097,chen_neural_2018,37
+A.2,Dynamics and simulation,WM-062,rackauckas_universal_2021,48
+A.2,Dynamics and simulation,WM-095,lu_learning_2021,3
+A.2,Dynamics and simulation,WM-096,li_fourier_2021,4
+A.2,Dynamics and simulation,WM-028,kontolati_learning_2024,32
+A.2,Dynamics and simulation,WM-034,wang_latent_2024,104
+A.2,Dynamics and simulation,WM-035,hu_state-space_2026,105
+A.2,Dynamics and simulation,WM-030,long_deep_2026,39
+A.2,Dynamics and simulation,WM-060,li_transformer_2022,47
+A.2,Dynamics and simulation,WM-004,liu_kepler_2026,22
+A.2,Dynamics and simulation,WM-008,luan_ph-dreamer_2026,26
+A.2,Dynamics and simulation,WM-006,liu_towards_2026,41
+A.2,Dynamics and simulation,WM-013,song_pmno_2026,43
+A.2,Dynamics and simulation,WM-015,kim_eqgino_2026,38
+A.2,Dynamics and simulation,WM-023,lara_benitez_neural_2025,45
+A.2,Dynamics and simulation,WM-024,liu_adaptive_2026,46
+A.2,Dynamics and simulation,WM-157,sanchez-gonzalez_learning_2020,106
+A.2,Dynamics and simulation,WM-009,liu_cogent_2026,107
+A.2,Dynamics and simulation,WM-032,jia_physics-guided_2021,108
+A.2,Dynamics and simulation,WM-061,kurth_fourcastnet_2023,109
+A.2,Dynamics and simulation,WM-158,bodnar_foundation_2025,110
+A.2,Dynamics and simulation,WM-050,ai_fourier_2026,111
+A.2,Dynamics and simulation,WM-051,qu_cross-resolution_2026,40
+A.2,Dynamics and simulation,WM-036,kumar_critical_2026,112
+A.2,Dynamics and simulation,WM-049,takamoto_pdebench_2022,61
+A.3,Equation discovery,WM-093,brunton_discovering_2016,15
+A.3,Equation discovery,WM-110,rudy_data-driven_2017,113
+A.3,Equation discovery,WM-116,messenger_weak_2021,114
+A.3,Equation discovery,WM-117,messenger_weak_2021_supplement,115
+A.3,Equation discovery,WM-118,kaheman_sindy-pi_2020,116
+A.3,Equation discovery,WM-109,champion_data-driven_2019,117
+A.3,Equation discovery,WM-063,lu_discovering_2022,52
+A.3,Equation discovery,WM-001,xiangrui_kong_blade_2026,7
+A.3,Equation discovery,WM-005,strouwen_bayesian_2026,51
+A.3,Equation discovery,WM-044,kashiwamura_uncertainty-aware_2026,118
+A.3,Equation discovery,WM-164,chowdhury_bayesian_2025,119
+A.3,Equation discovery,WM-007,basiri_autosindy_2026,120
+A.3,Equation discovery,WM-018,zhong_freeze_2026,53
+A.3,Equation discovery,WM-031,ruan_discovering_2026,8
+A.3,Equation discovery,WM-045,muratore_extracting_2026,121
+A.3,Equation discovery,WM-070,li_bi-level_2025,122
+A.3,Equation discovery,WM-071,xu_generative_2025,123
+A.3,Equation discovery,WM-099,cranmer_discovering_2020,28
+A.3,Equation discovery,WM-162,zhang_fast_2026,92
+A.3,Equation discovery,WM-163,baig_symmetry-constrained_2026,124
+A.3,Equation discovery,WM-047,dooley_data-driven_2026,76
+A.3,Equation discovery,WM-033,naik_discovering_2022,125
+A.3,Equation discovery,WM-041,massonis_distilling_2023,126
+A.3,Equation discovery,WM-172,reinbold_robust_2021,127
+A.3,Equation discovery,WM-159,jaberi_autorec_2027,128
+A.3,Equation discovery,WM-010,gallo_dynamics_2026,129
+A.3,Equation discovery,WM-016,shumaylov_when_2026,54
+A.3,Equation discovery,WM-017,pan_recovering_2026,55
+A.3,Equation discovery,WM-042,loman_structural_2026,130
+A.3,Equation discovery,WM-077,maiwald_driving_2016,131
+A.3,Equation discovery,WM-160,makke_interpretable_2024,95
+A.4,Causality and perturbations,WM-098,scholkopf_toward_2021,16
+A.4,Causality and perturbations,WM-043,chen_causal_2026,132
+A.4,Causality and perturbations,WM-046,bellot_neural_2022,77
+A.4,Causality and perturbations,WM-119,runge_inferring_2019,133
+A.4,Causality and perturbations,WM-131,runge_detecting_2019,134
+A.4,Causality and perturbations,WM-145,baumgartner_disentangling_2026,135
+A.4,Causality and perturbations,WM-151,gnecco_causal_2021,136
+A.4,Causality and perturbations,WM-152,liu_learning_2021,137
+A.4,Causality and perturbations,WM-153,ilse_selecting_2021,138
+A.4,Causality and perturbations,WM-154,weichwald_causality_2021,139
+A.4,Causality and perturbations,WM-082,nilforoshan_zero-shot_2023,140
+A.4,Causality and perturbations,WM-020,wu_doflow_2026,49
+A.4,Causality and perturbations,WM-002,kugelgen_extrapolation_2026,5
+A.4,Causality and perturbations,WM-019,jiang_learning_2026,6
+A.4,Causality and perturbations,WM-029,gonzalez_combinatorial_2026,50
+A.4,Causality and perturbations,WM-052,lorch_latent_2026,34
+A.4,Causality and perturbations,WM-053,huang_harmonycell_2026,68
+A.4,Causality and perturbations,WM-056,lotfollahi_predicting_2023,141
+A.4,Causality and perturbations,WM-072,wenkel_txpert_2026,142
+A.4,Causality and perturbations,WM-080,dong_causal_2023,143
+A.4,Causality and perturbations,WM-081,miladinovic_silico_2025,144
+A.4,Causality and perturbations,WM-040,nicol_spurious_2026,145
+A.4,Causality and perturbations,WM-048,zhu_auc-pr_2025,67
+A.4,Causality and perturbations,WM-155,mao_vcbench_2026,146
+A.4,Causality and perturbations,WM-156,kim_pertreason_2026,147
+A.4,Causality and perturbations,WM-078,li_probing_2025,148
+A.4,Causality and perturbations,WM-079,shimakawa_extrapolative_2024,149
+A.4,Causality and perturbations,WM-174,pesciullesi_transfer_2020,150
+A.5,Digital twins,WM-014,chung_physics-conforming_2027,44
+A.5,Digital twins,WM-026,makarov_twinweaver_2026,35
+A.5,Digital twins,WM-027,wang_twin-gpt_2024,36
+A.5,Digital twins,WM-068,ovaskainen_digital_2026,11
+A.5,Digital twins,WM-069,chen_continual_2026,151
+A.5,Digital twins,WM-111,kapteyn_probabilistic_2021,96
+A.5,Digital twins,WM-130,li_statistical_2024,152
+A.5,Digital twins,WM-132,andres_arcones_embedding_arxiv_2026,153
+A.5,Digital twins,WM-133,ma_bridging_2026,154
+A.5,Digital twins,WM-134,kapteyn_physics-based_2020,155
+A.5,Digital twins,WM-135,tezzele_adaptive_2026,156
+A.5,Digital twins,WM-136,thelen_comprehensive_2022_supplement,157
+A.5,Digital twins,WM-137,thelen_comprehensive_2022,158
+A.5,Digital twins,WM-138,fridkin_physics-informed_2026,159
+A.5,Digital twins,WM-167,corral-acero_digital_2020,160
+A.5,Digital twins,WM-168,donato_self-updating_2024,161
+A.5,Digital twins,WM-177,ritto_digital_2021,162
+A.6,Autonomous experimentation,WM-003,xu_self-driving_nodate,57
+A.6,Autonomous experimentation,WM-037,macleod_self-driving_2022,163
+A.6,Autonomous experimentation,WM-054,sheng_synthesizing_2026,70
+A.6,Autonomous experimentation,WM-073,kusne_--fly_2020,65
+A.6,Autonomous experimentation,WM-074,volk_alphaflow_2023,62
+A.6,Autonomous experimentation,WM-076,christensen_data-science_2021,164
+A.6,Autonomous experimentation,WM-083,deneault_toward_2021,165
+A.6,Autonomous experimentation,WM-084,li_autonomous_2020,89
+A.6,Autonomous experimentation,WM-085,liang_real-time_2025,66
+A.6,Autonomous experimentation,WM-102,burger_mobile_2020,69
+A.6,Autonomous experimentation,WM-103,macleod_self-driving_2020,91
+A.6,Autonomous experimentation,WM-104,gongora_bayesian_2020,166
+A.6,Autonomous experimentation,WM-105,langner_beyond_2020,167
+A.6,Autonomous experimentation,WM-106,dave_autonomous_2020,168
+A.6,Autonomous experimentation,WM-107,mekki-berrada_two-step_2021,93
+A.6,Autonomous experimentation,WM-092,szymanski_autonomous_2023,13
+A.6,Autonomous experimentation,WM-169,attia_closed-loop_2020,169
+A.6,Autonomous experimentation,WM-171,nikolaev_autonomy_2016,170
+A.6,Autonomous experimentation,WM-022,desai_autoscilab_2025,79
+A.6,Autonomous experimentation,WM-039,bai_dynamic_2024,74
+A.6,Autonomous experimentation,WM-064,yang_end--end_2026,88
+A.6,Autonomous experimentation,WM-087,roch_chemos_plos_2020,171
+A.6,Autonomous experimentation,WM-088,febba_autonomous_2026,172
+A.6,Autonomous experimentation,WM-089,jiang_self-evolving_2026,173
+A.6,Autonomous experimentation,WM-090,fei_agentic_2026,90
+A.6,Autonomous experimentation,WM-091,bulanadi_beyond_2026,174
+A.6,Autonomous experimentation,WM-108,harris_active_2025,94
+A.6,Autonomous experimentation,WM-115,wakabayashi_bayesian_2022,175
+A.6,Autonomous experimentation,WM-139,wang_labrobfail_2026,176
+A.6,Autonomous experimentation,WM-173,caramelli_networking_2018,177
+A.6,Autonomous experimentation,WM-114,slade_personalizing_2022,178
+A.7,Molecular and biological design,WM-038,rapp_self-driving_2024,72
+A.7,Molecular and biological design,WM-055,yang_active_2025,58
+A.7,Molecular and biological design,WM-058,singh_generalized_2025,87
+A.7,Molecular and biological design,WM-059,pandi_versatile_2022,71
+A.7,Molecular and biological design,WM-057,amara_vivo_2013,81
+A.7,Molecular and biological design,WM-100,merchant_scaling_2023,9
+A.7,Molecular and biological design,WM-120,rosenbrock_machine-learned_2021,179
+A.7,Molecular and biological design,WM-165,zheng_artificial_2021,180
+A.7,Molecular and biological design,WM-166,grimsley_adaptive_2019,181
+A.7,Molecular and biological design,WM-101,jumper_highly_2021,33
+A.7,Molecular and biological design,WM-121,barrio-hernandez_clustering_2023,182
+A.7,Molecular and biological design,WM-127,lin_language_2022,183
+A.7,Molecular and biological design,WM-128,baek_accurate_2021,184
+A.7,Molecular and biological design,WM-170,abramson_accurate_2024,185
+A.7,Molecular and biological design,WM-122,dauparas_robust_2022,10
+A.7,Molecular and biological design,WM-123,pacesa_one-shot_2025,73
+A.7,Molecular and biological design,WM-124,yeh_novo_2023,186
+A.7,Molecular and biological design,WM-125,bennett_improving_2023,187
+A.7,Molecular and biological design,WM-126,gainza_novo_2023,188
+A.7,Molecular and biological design,WM-129,anishchenko_novo_2021,189
+A.7,Molecular and biological design,WM-176,madani_large_2023,190
+A.8,Scientific agents,WM-011,murphy_model_2026,63
+A.8,Scientific agents,WM-012,guan_are_2026,31
+A.8,Scientific agents,WM-021,elteto_atlas_2026,12
+A.8,Scientific agents,WM-025,xia_sr-scientist_2026,78
+A.8,Scientific agents,WM-065,zhao_evoscm_2026,191
+A.8,Scientific agents,WM-066,ghareeb_multi-agent_2026,192
+A.8,Scientific agents,WM-067,gottweis_accelerating_2026,193
+A.8,Scientific agents,WM-086,king_automation_2009,194
+A.8,Scientific agents,WM-175,williams_cheaper_2015,195
+A.8,Scientific agents,WM-140,m_bran_augmenting_2024,196
+A.8,Scientific agents,WM-075,boiko_autonomous_2023,21
+A.8,Scientific agents,WM-141,lu_ai_2024,197
+A.8,Scientific agents,WM-142,wei_ai_2025,198
+A.8,Scientific agents,WM-112,romera-paredes_mathematical_2024,29
+A.8,Scientific agents,WM-113,mankowitz_faster_2023,199

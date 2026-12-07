@@ -1,0 +1,164 @@
+\section{Benchmark Experiments and Empirical Evaluation}
+\label{sec:evidence}
+
+\subsection{Coarse Archived Baseline and Compositional Sensitivity}
+Whereas Section~\ref{sec:cases} resolves full six-element profiles on four primary sources, scaling empirical evaluation across the 177-record corpus contrasts coarse publication-level gate coding against condition-grounded \emph{Sci-Bench} auditing. Because the frozen archive incorporates empirical models alongside evaluation methods, conceptual frameworks, and perspective articles---including 17 \emph{conceptual\_review} sources and two evaluation-methodology studies (WM-040 and WM-048)---this baseline section first characterizes the historical gate ledger and its compositional sensitivity before Section~\ref{sec:scibench-audit} evaluates packet-grounded qualification evidence on \emph{Sci-Bench}.
+
+Archived capability--evidence descriptors place 106 records at S4--S6 and 122 at E3--E4, with 43 in the modal S4/E3 cell: strong predictive validation yields high evidence descriptors without establishing a qualified discovery claim. Table~\ref{tab:gate-outcomes} summarizes the six coarse archived gate counts, where forward modeling ($149$, 84.2\%), intervention ($117$, 66.1\%), and discovery utility ($107$, 60.5\%) occur far more frequently than mechanism recovery ($27$, 15.3\%) and prospective discovery ($9$, 5.1\%).
+
+\begin{table}[tbp]
+\caption{Positive archived claim labels by denominator (coarse publication-level baseline).}
+\label{tab:gate-outcomes}
+\centering
+\WMTableSetup
+\begin{threeparttable}
+\begin{tabularx}{\linewidth}{@{}M{.23\linewidth}>{\centering\arraybackslash}m{.19\linewidth}X@{}}
+\toprule
+\WMTableHeader
+\textbf{Claim family} & \textbf{Positive records} & \textbf{Interpretation limit} \\
+\midrule
+\multicolumn{3}{@{}c@{}}{\textit{Full publication archive ($n=177$)}} \\
+\midrule
+Forward~modeling & 149/177 (84.2\%) & \textbf{Does not establish mechanism or~discovery} \\
+Intervention~modeling & 117/177 (66.1\%) & \textbf{Does not establish causal~identification} \\
+Mechanism~modeling & 27/177 (15.3\%) & Requires \textbf{source-specific structure and discriminating~evidence} \\
+Discovery~utility & 107/177 (60.5\%) & Includes \textbf{contextual records and monitoring~utility} \\
+Prospective~discovery & 9/177 (5.1\%) & \textbf{Does not establish a feedback update or full~qualification} \\
+\midrule
+\multicolumn{3}{@{}c@{}}{\textit{Records with an applicable digital-twin label ($n=20$)}} \\
+\midrule
+Digital~twin & 12/20 (60.0\%) & Percentage applies to the \textbf{applicable~subset} \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Note:} Claim families overlap within individual publication records. Archived labels summarize historical publication-level coding prior to packet-grounded verification, and a non-pass reflects missing, insufficient, or inapplicable evidence.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+Exact archived gate combinations reveal what a single composite score obscures. The most frequent historical patterns are $F+I+D$ (45 records), $F+I$ (43), and $F+D$ (17), whereas 16 records pass discovery utility alone among the five corpus-wide gates---an artifact driven in part by conceptual papers and generic inherited entries. Across loop and replication indicators, 51 records carry a positive prospective-experiment flag, 29 carry a positive physical-loop flag, and nine pass the prospective-discovery gate; both the 29 physical-loop records and the nine discovery-pass records fall within the 51 prospective-experiment records with zero overlap between the two subsets, 13 prospective-experiment records carry neither indicator, and 139 records across the 177-record corpus carry neither flag. This zero overlap reflects divergent historical criteria rather than any trade-off between physical feedback and discovery: open-loop proposals with separated validation pass the historical discovery gate without model updating, whereas closed-loop synthesis platforms lack an automatic discovery pass. Among the nine archived prospective-discovery passes, seven target candidate or functional artifacts and two target computational constructions or algorithms, alongside representative advances in materials prediction \cite{merchant_scaling_2023}, protein and binder design \cite{dauparas_robust_2022,pacesa_one-shot_2025}, and verifiable program search \cite{romera-paredes_mathematical_2024}. In the archived replication field, 162 records are coded \emph{not verified}, 15 are coded \emph{not reported}, and zero carry an E5 label.
+
+Applying the four nested exclusions from Section~\ref{sec:review-protocol} confirms how record composition shifts coarse percentages while preserving rank order. Excluding the 17 \emph{conceptual\_review} records ($n=160$) leaves 149 forward, 116 intervention, 27 mechanism, 90 discovery-utility, and nine prospective-discovery passes, showing that all 17 conceptual records carry an archived discovery-utility pass without passing forward, mechanism, or prospective discovery. Further excluding WM-040 and WM-048 ($n=158$) yields $149,114,27,90,9$ passes for $F,I,M,D,P$ ($94.3\%,72.2\%,17.1\%,57.0\%,5.7\%$), and additionally excluding WM-021, WM-031, and WM-092 ($n=155$) yields $146,112,27,89,9$. Across all four denominators, coarse historical labels neither verify condition-specific source citations nor determine how many studies satisfy all six qualification elements.
+
+\subsection{Packet-Grounded Qualification Audit on Sci-Bench}
+\label{sec:scibench-audit}
+Evaluating the same 177 studies on Track~1 of \emph{Sci-Bench} replaces coarse publication impressions with citation-verified condition checks across all 2,529 condition instances. Figure~\ref{fig:scibench-audit} synthesizes the resulting qualification profile, joint requirement funnel, comparison against coarse archived counts, and thematic breakdown, while Table~\ref{tab:scibench-conditions} details outcomes across all 17 atomic conditions and both packet-coverage strata.
+
+\begin{figure}[!tb]
+\centering
+\includegraphics[width=\linewidth]{fig09-scibench-audit.pdf}
+\caption{Packet-grounded qualification and capability audit across the 177 \emph{Sci-Bench} source items. Top-left: condition-level outcomes across the six core qualification requirements, highlighting primary bottlenecks in evidence-driven updating ($163$ unmet) and separated validation ($165$ unmet). Top-right: joint qualification funnel showing the distribution of supported requirements per study ($0$ to $6$), peaking at two requirements ($61$ studies) with one study satisfying all six (WM-085). Bottom-left: direct comparison between coarse archived publication labels and packet-grounded conjunctive gate passes across the same 177-record denominator. Bottom-right: Stage~1 candidate support ($99$ total) versus Stage~2 full discovery qualification ($1$) across the eight corpus themes.}
+\Description{A four-panel benchmark chart summarizes the 177-item Sci-Bench audit: horizontal stacked bars for six qualification requirements at top-left, a histogram from 0 to 6 supported requirements peaking at 2 with 1 at 6 at top-right, a paired dumbbell comparison between coarse archived counts and packet-grounded passes at bottom-left, and grouped horizontal bars across eight themes at bottom-right.}
+\label{fig:scibench-audit}
+\end{figure}
+
+At Stage~1, 99 of the 177 studies (55.9\%) establish candidate world-model status within their extracted packets by jointly documenting an interpretable scientific state ($128/177$, 72.3\%) and an evaluated dynamics or response operator ($101/177$, 57.1\%), while 78 packets remain insufficient on at least one baseline element. At Stage~2, however, requiring all four claim-level commitments produces a steep funnel (Figure~\ref{fig:scibench-audit}, top-right): across the 177 items, 45 studies support zero requirements, 25 support one, 61 support exactly two (the candidate peak), 28 support three, 13 support four, four support five, and only a single study ($1/177$, 0.6\%) satisfies all six qualification elements simultaneously.
+
+Inspecting the upper tail of this funnel demonstrates how \emph{Sci-Bench} pinpoints exact evidential boundaries. The sole fully qualified item is AMASE (WM-085) \cite{liang_real-time_2025}, an autonomous materials system whose packet documents Sn-side thin-film phase-boundary states, a CALPHAD extrapolation operator, active XRD experiment selection, iterative real-time self-updating of CALPHAD parameters and reference structures, and bounded eutectic phase-diagram validation. Immediately below, four studies satisfy five of six requirements and halt at a single missing commitment: ATLAS (WM-021) \cite{elteto_atlas_2026}, sparse equation discovery across chaotic and climate regimes (WM-162) \cite{zhang_fast_2026}, and two-step nanoparticle synthesis optimization (WM-107) \cite{mekki-berrada_two-step_2021} each document state, operator, object, guided action, and feedback updating while lacking packet-confirmed separated final validation at the claimed scope, whereas active oversight in autonomous Bayesian optimization (WM-108) \cite{harris_active_2025} satisfies separated testing for workflow quality control without proposing a bounded scientific discovery object. Conversely, \emph{Sci-Bench} explicitly flags contrary evidence rather than conflating it with missing text: testing whether FNO-3D zero-shot Navier--Stokes super-resolution (WM-096) \cite{li_fourier_2021} establishes an unknown fluid mechanism yields \emph{supported} candidate and forward-prediction status ($F$) alongside \emph{contradicted} discovery qualification, because the excerpts confirm predictive resolution transfer rather than a novel physical mechanism. Two further items register condition-level contradictions: symbolic-regression review benchmarks (WM-160) \cite{makke_interpretable_2024} on \emph{auditable\_novelty} (rediscovery of known laws) and probabilistic digital-twin graphical modeling (WM-111) \cite{kapteyn_probabilistic_2021} on \emph{real\_system\_validation} (prescribed synthetic trajectory rather than physical asset measurements).
+
+\begin{table}[!tb]
+\caption{Atomic condition outcomes and packet-coverage stratification on Track~1 of Sci-Bench.}
+\label{tab:scibench-conditions}
+\centering
+\WMTableSetup
+\setlength{\tabcolsep}{3.8pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{threeparttable}
+\begin{tabularx}{\linewidth}{@{}M{.29\linewidth}>{\centering\arraybackslash}m{.10\linewidth}>{\centering\arraybackslash}m{.165\linewidth}>{\centering\arraybackslash}m{.115\linewidth}X@{}}
+\toprule
+\WMTableHeader
+\textbf{Atomic condition or stratum} & \textbf{Evaluated} & \textbf{Supported} & \textbf{Insufficient} & \textbf{Contradicted / Gate role} \\
+\midrule
+\multicolumn{5}{@{}c@{}}{\textit{Core six-element qualification conditions ($n=177$)}} \\
+\midrule
+\texttt{scientific\_state} & 177 & 128 (72.3\%) & 49 & 0; Stage~1 candidate${}+F$ \\
+\texttt{response\_operator} & 177 & 101 (57.1\%) & 76 & 0; Stage~1 candidate${}+F$ \\
+\texttt{discovery\_object} & 177 & 27 (15.3\%) & 149 & 1 (WM-096); Stage~2${}+P$ \\
+\texttt{model\_guided\_operation} & 177 & 27 (15.3\%) & 150 & 0; Stage~2${}+P$ \\
+\texttt{evidence\_driven\_update} & 177 & 14 (7.9\%) & 163 & 0; Stage~2 bottleneck \\
+\texttt{separated\_validation} & 177 & 12 (6.8\%) & 165 & 0; Stage~2${}+P$ bottleneck \\
+\midrule
+\multicolumn{5}{@{}c@{}}{\textit{Operation-specific and referent-specific conditions}} \\
+\midrule
+\texttt{out\_of\_sample\_prediction} & 177 & 30 (16.9\%) & 147 & 0; Forward gate ($F=24$) \\
+\texttt{changed\_condition} & 177 & 23 (13.0\%) & 154 & 0; Intervention gate ($I=11$) \\
+\texttt{intervention\_validation} & 177 & 12 (6.8\%) & 165 & 0; Intervention gate ($I=11$) \\
+\texttt{executable\_structure} & 177 & 76 (42.9\%) & 101 & 0; Mechanism gate ($M=15$) \\
+\texttt{discriminating\_test} & 177 & 17 (9.6\%) & 160 & 0; Mechanism gate ($M=15$) \\
+\texttt{tested\_utility} & 177 & 8 (4.5\%) & 169 & 0; Utility gate ($D=8$) \\
+\texttt{proposal\_before\_validation} & 177 & 3 (1.7\%) & 174 & 0; Prospective gate ($P=0$) \\
+\texttt{auditable\_novelty} & 177 & 0 (0.0\%) & 175 & 2 (WM-096, WM-160); $P$ \\
+\texttt{real\_system\_link} & 17 & 13 (76.5\%) & 4 & 0; Digital-twin gate ($2/17$) \\
+\texttt{continuing\_updates} & 17 & 3 (17.6\%) & 14 & 0; Digital-twin bottleneck \\
+\texttt{real\_system\_validation} & 17 & 5 (29.4\%) & 11 & 1 (WM-111); Digital~twin \\
+\midrule
+\multicolumn{5}{@{}c@{}}{\textit{Conjunctive pass counts stratified by packet coverage}} \\
+\midrule
+Standard excerpt packets & 125 & 79 cand.\ (63.2\%) & 46 cand. & 1 qual.; $F{=}20$, $I{=}7$, $M{=}14$,~$D{=}7$ \\
+Limited-outcome packets & 52 & 20 cand.\ (38.5\%) & 32 cand. & 0 qual.; $F{=}4$, $I{=}4$, $M{=}1$,~$D{=}1$ \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Note:} Total atomic checks equal $2{,}529$ ($14\times177 + 3\times17$). Conjunctive gates require every constituent condition to be marked \emph{supported} with verified packet excerpt identifiers.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+Table~\ref{tab:scibench-conditions} explains the sharp contraction from coarse archived labels to packet-grounded passes (Figure~\ref{fig:scibench-audit}, bottom-left): forward modeling drops from $149$ to $24$, intervention from $117$ to $11$, discovery utility from $107$ to $8$, mechanism from $27$ to $15$, digital twin from $12/20$ to $2/17$, and prospective discovery from $9$ to $0$. Three structural mechanisms drive this gap. First, conjunctive gating eliminates partial credit: although $76$ studies expose an \emph{executable\_structure}, only $17$ pair it with a \emph{discriminating\_test}, yielding $15$ mechanism passes; similarly, $13$ of $17$ digital-twin studies document a \emph{real\_system\_link}, yet only three verify \emph{continuing\_updates}. Second, citation grounding removes generic attribution: conceptual and perspective papers ($0/8$ candidates in Figure~\ref{fig:scibench-audit}, bottom-right) no longer accumulate discovery-utility passes without an evaluated model. Third, excerpt-window coverage bounds recall: standard excerpt packets ($n=125$) achieve higher candidate ($63.2\%$ versus $38.5\%$) and mechanism ($11.2\%$ versus $1.9\%$) detection than limited-outcome packets ($n=52$), showing why an \emph{insufficient} verdict denotes unverified packet support rather than system failure. Across themes, candidate density peaks in equation discovery ($25/31$), dynamics and simulation ($19/26$), digital twins ($11/17$), and autonomous experimentation ($20/31$), whereas full qualification requires closing the updating ($163$ unmet) and separated-validation ($165$ unmet)~bottlenecks.
+
+\FloatBarrier
+\subsection{Controlled Diagnostic Experiments}
+\label{sec:diagnostic-tasks}
+Track~2 of \emph{Sci-Bench} tests whether the two dominant bottlenecks identified in Track~1---evidence-driven updating and separated validation---alongside predictive holdout limits directly govern discovery reliability under known ground truth. Figure~\ref{fig:diagnostic-tasks} and Table~\ref{tab:diagnostic-results} report quantitative outcomes across Tasks~D1--D3.
+
+\begin{figure}[!tb]
+\centering
+\includegraphics[width=\linewidth]{fig10-diagnostic-tasks.pdf}
+\caption{Controlled diagnostic results on Track~2 of \emph{Sci-Bench}. Left (Task~D1, $n=120$ held-out worlds): mechanism recovery rate (top) and held-out RMSE (bottom) across random versus disagreement-guided interventions crossed with frozen versus feedback-updated weights; observational RMSE ($0.437$) ties identically across all four settings, whereas feedback updating lifts recovery from $0\%$ to $79.2\%$--$87.5\%$ and lowers intervention RMSE from $0.671$ to $0.482$--$0.475$. Middle (Task~D2, $n=120$ worlds across candidate pools $K\in\{8,32,128\}$): paired false-acceptance rates (top) and rising selection optimism bias (bottom) when reusing screening data versus separated validation. Right (Task~D3, 10,001-row EMPS physical record): chronological holdout RMSE across three nested models (top) and representative acceleration trajectories (bottom), illustrating predictive utility ($0.029$ RMSE) without unique physical-law discovery.}
+\Description{A three-column experimental results chart shows Task D1 mechanism recovery and held-out RMSE bars at left, Task D2 paired false-acceptance bars and rising optimism bias curve in the middle, and Task D3 EMPS holdout RMSE bars and oscillation waveforms at right.}
+\label{fig:diagnostic-tasks}
+\end{figure}
+
+In Task~D1 ($n=120$ test worlds, query budget $B=8$), all four experimental policies achieve an identical passive observational RMSE of $0.437$, confirming that observational fit alone leaves competing mechanisms indistinguishable when candidate laws coincide at $a=0$. Without evidence-driven updating (\emph{random/frozen} and \emph{disagreement/frozen}), exact mechanism recovery remains at $0.0\%$ with a $100\%$ abstention rate and an intervened holdout RMSE of $0.671$. Enabling closed-loop weight updates lifts mechanism recovery to $79.2\%$ under random interventions (intervention RMSE $0.482$; paired RMSE reduction $-0.189$, 95\% bootstrap CI $[-0.216,-0.163]$) and to $87.5\%$ under disagreement-guided interventions (intervention RMSE $0.475$; paired recovery gain $+87.5\%$ over frozen, 95\% CI $[81.7\%,93.3\%]$, and $+8.3\%$ over random updating, 95\% CI $[-0.8\%,16.7\%]$). Feedback updating is therefore strictly necessary to convert interventions into mechanism identification, while disagreement-guided action selection concentrates the fixed query budget on informative discriminating regimes.
+
+\begin{table}[!tb]
+\caption{Quantitative results across controlled diagnostic tasks D1--D3 on Track~2 of Sci-Bench.}
+\label{tab:diagnostic-results}
+\centering
+\WMTableSetup
+\setlength{\tabcolsep}{4pt}
+\begin{threeparttable}
+\begin{tabularx}{\linewidth}{@{}M{.26\linewidth}>{\centering\arraybackslash}m{.19\linewidth}>{\centering\arraybackslash}m{.19\linewidth}X@{}}
+\toprule
+\WMTableHeader
+\textbf{Diagnostic task and setting} & \textbf{Primary outcome} & \textbf{Error or bias metric} & \textbf{Paired contrast / 95\% bootstrap CI} \\
+\midrule
+\multicolumn{4}{@{}c@{}}{\textit{Task D1: Mechanism recovery under fixed budget ($n=120$ test worlds, $B=8$)}} \\
+\midrule
+Random + Frozen & 0.0\% recovery & Obs.\ 0.437 / Int.\ 0.671 & 100\% abstention; non-identifying~baseline \\
+Disagreement + Frozen & 0.0\% recovery & Obs.\ 0.437 / Int.\ 0.671 & 100\% abstention; action alone~insufficient \\
+Random + Updated & 79.2\% recovery & Obs.\ 0.437 / Int.\ 0.482 & $+79.2\%$ recov.\ $[71.7\%,85.8\%]$ vs.~Frozen \\
+Disagreement + Updated & \textbf{87.5\% recovery} & Obs.\ 0.437 / \textbf{Int.\ 0.475} & $+87.5\%$ recov.\ $[81.7\%,93.3\%]$; $\Delta$Int.~$[-0.222,-0.169]$ \\
+\midrule
+\multicolumn{4}{@{}c@{}}{\textit{Task D2: Candidate screening reuse versus separated validation ($n=120$ test worlds)}} \\
+\midrule
+Pool size $K=8$ & 41.7\% vs.\ \textbf{10.0\%}~FA & $+0.123$ optimism & $\Delta$FA $+31.7\%$ $[22.5\%,40.0\%]$; $\Delta\mu$~$[0.095,0.149]$ \\
+Pool size $K=32$ & 39.2\% vs.\ \textbf{11.7\%}~FA & $+0.201$ optimism & $\Delta$FA $+27.5\%$ $[20.0\%,35.8\%]$; $\Delta\mu$~$[0.172,0.232]$ \\
+Pool size $K=128$ & 22.5\% vs.\ \textbf{8.3\%}~FA & \textbf{$+0.248$ optimism} & $\Delta$FA $+14.2\%$ $[8.3\%,20.0\%]$; $\Delta\mu$~$[0.222,0.275]$ \\
+\midrule
+\multicolumn{4}{@{}c@{}}{\textit{Task D3: Chronological physical holdout on EMPS (5,000 fit / 5,001 test rows)}} \\
+\midrule
+Mean acceleration baseline & Train RMSE~0.414 & Test RMSE~0.423 & Constant bias $-0.025$; zero dynamical~structure \\
+Linear state + force model & Train RMSE~0.089 & Test RMSE~0.105 & Captures linear drift; misses zero-crossing~step \\
+Linear + Coulomb $\operatorname{sign}(v)$ & \textbf{Train RMSE~0.024} & \textbf{Test RMSE~0.029} & $-72.3\%$ test error vs.\ linear; predictive~utility \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Note:} Obs.\ and Int.\ denote observational and intervention holdout RMSE; FA denotes false-acceptance rate against the true $0.5$ utility threshold; $\Delta\mu$ denotes paired screening-minus-validation utility optimism.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+In Task~D2 ($n=120$ test worlds), reusing noisy screening scores to certify the top selected candidate inflates apparent utility systematically as search breadth grows: mean selection optimism rises monotonically from $+0.123$ ($95\%$ CI $[0.095,0.149]$) at $K=8$ to $+0.201$ ($[0.172,0.232]$) at $K=32$ and $+0.248$ ($[0.222,0.275]$) at $K=128$. Without separated testing, false acceptance reaches $41.7\%$, $39.2\%$, and $22.5\%$ across $K\in\{8,32,128\}$ (where larger pools contain more genuinely above-threshold candidates yet incur the severest magnitude overestimate), whereas an equal-budget separated validation measurement suppresses false acceptance to $10.0\%$, $11.7\%$, and $8.3\%$, respectively---confirming why \emph{separated\_validation} functions as a non-negotiable qualification gate.
+
+In Task~D3, fitting nested models to the first 5,000 EMPS measurements reduces chronological holdout RMSE across the subsequent 5,001 rows from $0.423$ (mean baseline) to $0.105$ (linear position, velocity, and force) and down to $0.029$ upon adding the Coulomb velocity-sign term $\operatorname{sign}(v)$---a $72.3\%$ error reduction over the linear dynamics that tracks zero-velocity friction reversals closely (Figure~\ref{fig:diagnostic-tasks}, right). Even so, a chronological split within one inherited observational record certifies out-of-sample predictive utility of a candidate term without adjudicating structural uniqueness against alternative nonlinear friction laws under targeted physical interventions, reinforcing the evidential boundary between forward prediction ($F$) and prospective law discovery ($P$).

@@ -1,0 +1,88 @@
+[
+  {
+    "id": "WM-021",
+    "sha256": "f9ca0e09cd6ca97b1f11317e6b750856d982760069b8eb8246a1d737430629e4",
+    "url": "https://arxiv.org/abs/2606.12386v1",
+    "evidence": [
+      {"id": "ATL-T3", "page": 4, "kind": "text", "rect": [106, 468, 507, 524], "locator": "Figure 2 caption, experiment design loop"},
+      {"id": "ATL-T4", "page": 8, "kind": "text", "rect": [106, 498, 507, 609], "locator": "Section 4.2, held-out behavioral and structural evaluation"},
+      {"id": "ATL-T1", "page": 6, "kind": "text", "rect": [106, 376, 507, 514], "locator": "Section 3.3, Hypothesis Generator"},
+      {"id": "ATL-T2", "page": 2, "kind": "text", "rect": [106, 274, 507, 406], "locator": "Figure 1 caption"},
+      {"id": "ATL-F1", "page": 2, "kind": "image", "rect": [106, 68, 507, 273], "locator": "Figure 1 panels"}
+    ],
+    "items": [
+      {
+        "id": "ATL-01", "claim_gate": "feedback_update",
+        "claim": "ATLAS uses returning experiment results to train new candidate models during the loop.",
+        "checks": [
+          {"id": "feedback", "criterion": "The next step uses a dataset augmented with new experiment results.", "status": "supported", "acceptable_evidence": [["ATL-T1"]], "reason": "The experiment and its results are added before the next update."},
+          {"id": "update", "criterion": "The model update trains new DisRNNs from scratch on that dataset.", "status": "supported", "acceptable_evidence": [["ATL-T1"]], "reason": "Section 3.3 describes retraining a new set of DisRNNs."}
+        ]
+      },
+      {
+        "id": "ATL-02", "claim_gate": "discovery_utility", "visual_key_evidence": true,
+        "claim": "For the Q-learning agent, Figure 1 marks a 10-fold sample-efficiency advantage over random experiments for recovering computational structure.",
+        "checks": [
+          {"id": "comparison", "criterion": "The study compares ATLAS experiment selection with random experiments on a Q-learning agent.", "status": "supported", "acceptable_evidence": [["ATL-T2"], ["ATL-F1"]], "reason": "The caption defines the two groups and the top row's agent."},
+          {"id": "effect", "criterion": "The Q-learning computational-structure panel specifically marks a 10-fold advantage.", "status": "supported", "acceptable_evidence": [["ATL-F1"]], "reason": "The top-middle panel labels the difference 10x."}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "WM-031",
+    "sha256": "deed4921a66bd9072f061cbf40b4d1d1d935daeff194d6df3c71dbe54ad7af5d",
+    "url": "https://doi.org/10.1038/s43588-025-00904-8",
+    "evidence": [
+      {"id": "PSE-T1", "page": 6, "kind": "text", "rect": [39, 412, 299, 661], "locator": "Results, Electro-mechanical positioning system"},
+      {"id": "PSE-T2", "page": 8, "kind": "text", "rect": [39, 524, 296, 636], "locator": "Figure 5 caption, first column"},
+      {"id": "PSE-F1", "page": 8, "kind": "image", "rect": [39, 46, 560, 220], "locator": "Figure 5 panels a–d"}
+    ],
+    "items": [
+      {
+        "id": "PSE-01", "claim_gate": "forward_modeling", "visual_key_evidence": true,
+        "claim": "The representative EMPS equation plotted in Figure 5c achieves lower RMSE than the equation in Figure 5d.",
+        "checks": [
+          {"id": "evaluated_output", "criterion": "Panels 5c and 5d both report prediction performance for the EMPS system.", "status": "supported", "acceptable_evidence": [["PSE-T2"], ["PSE-F1", "PSE-T1"]], "reason": "The caption identifies both as predictions of the same system."},
+          {"id": "rmse", "criterion": "The indicated RMSE in panel 5c is lower than that in panel 5d.", "status": "supported", "acceptable_evidence": [["PSE-F1"]], "reason": "Panel c shows 0.027 and panel d shows 0.046."}
+        ]
+      },
+      {
+        "id": "PSE-02", "claim_gate": "prospective_discovery",
+        "claim": "The reported EMPS evaluation establishes that a previously unknown physical law was prospectively discovered.",
+        "checks": [
+          {"id": "novelty", "criterion": "The paper provides evidence that the EMPS equation expresses a previously unknown physical law.", "status": "insufficient", "acceptable_evidence": [["PSE-T1"]], "reason": "The study reports recovery against an existing reference equation and a predefined operator set."},
+          {"id": "prospective", "criterion": "The paper reports new measurements collected after locking the proposed law to discriminate it from alternatives.", "status": "insufficient", "acceptable_evidence": [["PSE-T1"]], "reason": "The excerpt describes the experimental dataset and its evaluation scope without documenting that prospective protocol."}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "WM-096",
+    "sha256": "6cd2645d4a50d1a61a261529b33747c674d78851bdbe6993b0961f81a17dc6f2",
+    "url": "https://arxiv.org/abs/2010.08895",
+    "evidence": [
+      {"id": "FNO-T1", "page": 8, "kind": "text", "rect": [106, 200, 506, 415], "locator": "Section 5.3, Navier–Stokes equation"},
+      {"id": "FNO-T2", "page": 9, "kind": "text", "rect": [106, 82, 506, 182], "locator": "Section 5.4, zero-shot super-resolution"},
+      {"id": "FNO-T3", "page": 2, "kind": "text", "rect": [111, 208, 500, 249], "locator": "Figure 1 caption"},
+      {"id": "FNO-F1", "page": 2, "kind": "image", "rect": [135, 80, 478, 207], "locator": "Figure 1 bottom panel"}
+    ],
+    "items": [
+      {
+        "id": "FNO-01", "claim_gate": "forward_modeling",
+        "claim": "FNO predicts future vorticity and is evaluated at a higher resolution than that used for training in the zero-shot example.",
+        "checks": [
+          {"id": "state_operator", "criterion": "The learned operator maps earlier vorticity to future vorticity.", "status": "supported", "acceptable_evidence": [["FNO-T1"]], "reason": "The operator is explicitly defined over earlier and later times."},
+          {"id": "validation", "criterion": "The zero-shot experiment changes from a coarser training resolution to a finer evaluation resolution.", "status": "supported", "acceptable_evidence": [["FNO-T2"], ["FNO-T3"]], "reason": "The text gives both resolutions and identifies which one trained the model."}
+        ]
+      },
+      {
+        "id": "FNO-02", "claim_gate": "forward_modeling",
+        "claim": "The reported zero-shot experiment trains at 256 × 256 × 80 and evaluates at 64 × 64 × 20.",
+        "checks": [
+          {"id": "resolutions", "criterion": "The larger grid is used for training and the smaller grid is used for testing.", "status": "contradicted", "acceptable_evidence": [["FNO-T2"], ["FNO-T3"]], "reason": "Section 5.4 assigns the smaller grid to training and the larger grid to evaluation."}
+        ]
+      }
+    ]
+  }
+]

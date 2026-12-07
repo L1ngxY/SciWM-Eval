@@ -1,0 +1,45 @@
+{
+  "manuscript_date": "2026-12-07",
+  "corpus_freeze_date": "2026-09-19",
+  "records": 177,
+  "record_gate_pairs": 1062,
+  "reference_count": 199,
+  "matrix_local_path_redactions": 12,
+  "files": {
+    "corpus-index.csv": {
+      "manuscript_input_sha256": "48ad7043e2d6dcb7f3c37eefab1984df3953489e6cd650bfbd810af551a7ffc2",
+      "repository_sha256": "48ad7043e2d6dcb7f3c37eefab1984df3953489e6cd650bfbd810af551a7ffc2"
+    },
+    "corpus-bibliography-map.csv": {
+      "manuscript_input_sha256": "94869031a04b542826e8502ebac08be98394b09ff04d3fee3a9368ff7cd0736e",
+      "repository_sha256": "697c04d38281d43911d166cd42e80aa9595ce4b3a079fe789887048d341a6753"
+    },
+    "claim-gate-audit.csv": {
+      "manuscript_input_sha256": "d568715fd0b12ddd2c4bd47c387ed2baed1f1533142a20f7a03d44a46356bb8d",
+      "repository_sha256": "d568715fd0b12ddd2c4bd47c387ed2baed1f1533142a20f7a03d44a46356bb8d"
+    },
+    "claim-gate-summary.csv": {
+      "manuscript_input_sha256": "0e81618eefe988842acb2b3b2a966b2c74911186d14394592a5c2c90da1ff2ae",
+      "repository_sha256": "0e81618eefe988842acb2b3b2a966b2c74911186d14394592a5c2c90da1ff2ae"
+    },
+    "corpus-summary.csv": {
+      "manuscript_input_sha256": "a2d54a6ba16028947f5f360553938364aaa0c25b0ffb6242e10e61d4e0f06fe9",
+      "repository_sha256": "a2d54a6ba16028947f5f360553938364aaa0c25b0ffb6242e10e61d4e0f06fe9"
+    },
+    "bibliographic-audit.csv": {
+      "manuscript_input_sha256": "55edfe5a7cb31c4030a4b0530b2a3e8c5baa087f56d63718973097ef0959a8c4",
+      "repository_sha256": "55edfe5a7cb31c4030a4b0530b2a3e8c5baa087f56d63718973097ef0959a8c4"
+    },
+    "evidence-matrix.csv": {
+      "manuscript_input_sha256": "4ba9040c9d7ffe7819fb273fba2e7e27bfc47f5ef68a6688e9512c5acc0ee502",
+      "repository_sha256": "3bc9c65f2d826c3199f4f3a8409c1cabdca5916df682f3fa2e720bef60627093"
+    },
+    "citation-source-reconciliation.csv": {
+      "manuscript_input_sha256": "d9ca4d6765d63781dd29b5f26cabbccc638576c5b65525aae4e715e46ab40a27",
+      "repository_sha256": "d9ca4d6765d63781dd29b5f26cabbccc638576c5b65525aae4e715e46ab40a27"
+    }
+  },
+  "bibliographic_revision_date": "2026-12-07",
+  "manuscript_bibliography_sha256": "478122a36e56be2a8b02ad6b3d3b7ae999026d91a36113486e69ac64a8b92afd",
+  "repository_bibliography_sha256": "03a210e4259479ae6dbce6e96f0ffa957d4bb6ad1ceaddf8ac4f9b6e78a67af1"
+}

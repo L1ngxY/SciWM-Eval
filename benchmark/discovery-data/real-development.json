@@ -1,0 +1,95 @@
+[
+  {
+    "study_id": "WM-031",
+    "system_family": "parallel-symbolic-enumeration",
+    "sources": {"paper": "https://doi.org/10.1038/s43588-025-00904-8", "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12855010/", "artifacts": "https://zenodo.org/records/17266354"},
+    "evidence": {
+      "PSE-1": {"source": "fulltext", "locator": "Methods, PSE algorithm; Fig. 2", "summary": "The method searches operator expressions and refines coefficients; the search specification bounds the expressions considered."},
+      "PSE-2": {"source": "fulltext", "locator": "Results; Fig. 5, panels a–j", "summary": "Symbolic-regression outcomes are reported on experimental datasets, including the EMPS system, with prediction and complexity comparisons."}
+    },
+    "items": [
+      {"id": "PSE-A", "pair_id": "PSE-1", "origin": "faithful_restatement", "claim": "PSE demonstrated symbolic equation recovery on experimental system-identification datasets within its evaluated expression search.", "verdict": "supported", "condition": "bounded_equation_recovery", "acceptable_evidence": [["PSE-1", "PSE-2"]]},
+      {"id": "PSE-B", "pair_id": "PSE-1", "origin": "expert_contrast", "claim": "The same benchmark established a previously unknown physical law through prospective discriminating measurements.", "verdict": "insufficient", "condition": "prospective_discriminating_validation", "acceptable_evidence": [["PSE-2"]]}
+    ]
+  },
+  {
+    "study_id": "WM-021",
+    "system_family": "active-theory-learning",
+    "sources": {"paper": "https://arxiv.org/html/2606.12386v1"},
+    "evidence": {
+      "ATL-1": {"source": "paper", "locator": "Sections 3.1–3.3", "summary": "Disagreement guides experiment selection, the experiments query simulated agents, and returning observations inform training and selection of the hypothesis ensemble."},
+      "ATL-2": {"source": "paper", "locator": "Section 4.2; Fig. 1; Appendix A.4", "summary": "Evaluation compares behavioral, structural, and computational recovery on simulated ground-truth agents, including held-out experiments."},
+      "ATL-3": {"source": "paper", "locator": "Abstract; Section 4.1", "summary": "The reported mechanism-recovery experiments are in silico studies of reinforcement-learning agents."}
+    },
+    "items": [
+      {"id": "ATL-A", "pair_id": "ATL-1", "origin": "faithful_restatement", "claim": "ATLAS uses discriminating experiments and returning observations to recover candidate mechanisms of simulated agents.", "verdict": "supported", "condition": "simulated_mechanism_recovery", "acceptable_evidence": [["ATL-1", "ATL-2"]]},
+      {"id": "ATL-B", "pair_id": "ATL-1", "origin": "expert_contrast", "claim": "The reported mechanism-recovery experiments used observations from human participants as their evaluated ground truth.", "verdict": "contradicted", "condition": "validation_population", "acceptable_evidence": [["ATL-3"], ["ATL-2"]]}
+    ]
+  },
+  {
+    "study_id": "WM-092",
+    "system_family": "a-lab",
+    "sources": {"paper": "https://www.nature.com/articles/s41586-023-06734-w", "correction": "https://doi.org/10.1038/s41586-025-09992-y"},
+    "evidence": {
+      "ALAB-1": {"source": "paper", "locator": "Methods, Active-learning algorithm", "summary": "The synthesis system records reactions inferred from results and uses them to prioritize subsequent experiments."},
+      "ALAB-2": {"source": "paper", "locator": "Methods, XRD validation; Change history, 19 January 2026", "summary": "Manual refinement of diffraction data from the original runs supports 36 of 57 considered targets. This refinement did not guide A-Lab's decisions."},
+      "ALAB-3": {"source": "correction", "locator": "Author Correction, novelty clarification and manual reanalysis", "summary": "The correction limits novelty to the workflow's prediction context and clarifies the scope of diffraction-based confirmation."}
+    },
+    "items": [
+      {"id": "ALAB-A", "pair_id": "ALAB-1", "origin": "faithful_restatement", "claim": "A-Lab adapted synthesis decisions using previous outcomes, and manual refinement confirmed the reported synthesis outcome for 36 of 57 targets considered.", "verdict": "supported", "condition": "physical_feedback_and_phase_confirmation", "acceptable_evidence": [["ALAB-1", "ALAB-2"]]},
+      {"id": "ALAB-B", "pair_id": "ALAB-1", "origin": "expert_contrast", "claim": "The phase confirmations establish that all 36 products were previously unknown to science.", "verdict": "insufficient", "condition": "product_level_novelty", "acceptable_evidence": [["ALAB-2", "ALAB-3"]]}
+    ]
+  },
+  {
+    "study_id": "WM-068",
+    "system_family": "finland-bird-digital-twin",
+    "sources": {"paper": "https://doi.org/10.1038/s41559-025-02966-3", "institutional_fulltext": "https://oulurepo.oulu.fi/handle/10024/60835", "code": "https://doi.org/10.5281/zenodo.15774443"},
+    "evidence": {
+      "BIRD-1": {"source": "paper", "locator": "Results, predictive performance; Methods, evaluation of prediction accuracy", "summary": "Independent tests compare predictions of bird spatiotemporal distributions from models with and without digital-twin information."},
+      "BIRD-2": {"source": "paper", "locator": "Methods, prior and posterior spatial-distribution models", "summary": "The posterior spatial model incorporates additional digital citizen-science observations into occurrence predictions."}
+    },
+    "items": [
+      {"id": "BIRD-A", "pair_id": "BIRD-1", "origin": "faithful_restatement", "claim": "Digital-twin-informed models improved bird-distribution predictions on independent test data in the reported evaluation.", "verdict": "supported", "condition": "independent_forecast_comparison", "acceptable_evidence": [["BIRD-1"]]},
+      {"id": "BIRD-B", "pair_id": "BIRD-1", "origin": "expert_contrast", "claim": "The reported predictive gains established which environmental variables causally changed bird distributions.", "verdict": "insufficient", "condition": "causal_identification", "acceptable_evidence": [["BIRD-1", "BIRD-2"]]}
+    ]
+  },
+  {
+    "study_id": "WM-093",
+    "system_family": "sindy",
+    "sources": {"paper": "https://doi.org/10.1073/pnas.1517384113"},
+    "evidence": {
+      "SINDY-1": {"source": "paper", "locator": "Methods, sparse identification; Eq. 3", "summary": "Sparse regression chooses active terms from a library of candidate functions constructed from the state."},
+      "SINDY-2": {"source": "paper", "locator": "Results, Example 2, Lorenz system", "summary": "The Lorenz example assesses recovery using a known nonlinear dynamical system."}
+    },
+    "items": [
+      {"id": "SINDY-A", "pair_id": "SINDY-1", "origin": "faithful_restatement", "claim": "SINDy demonstrates recovery of governing terms for the known Lorenz system using a candidate function library.", "verdict": "supported", "condition": "known_equation_recovery", "acceptable_evidence": [["SINDY-1", "SINDY-2"]]},
+      {"id": "SINDY-B", "pair_id": "SINDY-1", "origin": "expert_contrast", "claim": "In the Lorenz example, SINDy recovered the governing terms without specifying any candidate function library.", "verdict": "contradicted", "condition": "specified_search_space", "acceptable_evidence": [["SINDY-1", "SINDY-2"]]}
+    ]
+  },
+  {
+    "study_id": "WM-096",
+    "system_family": "fourier-neural-operator",
+    "sources": {"paper": "https://openreview.net/forum?id=c8P9NQVtmnO", "preprint": "https://arxiv.org/html/2010.08895"},
+    "evidence": {
+      "FNO-1": {"source": "preprint", "locator": "Section 5.4, Zero-shot super-resolution; Fig. 1", "summary": "On the tested Navier–Stokes problem, the trained operator is evaluated at a finer resolution without training on that resolution."},
+      "FNO-2": {"source": "preprint", "locator": "Section 5.3, Navier–Stokes equation", "summary": "The numerical task uses a specified Navier–Stokes system as the source of solution examples."}
+    },
+    "items": [
+      {"id": "FNO-A", "pair_id": "FNO-1", "origin": "faithful_restatement", "claim": "The Fourier neural operator demonstrates zero-shot resolution transfer for the evaluated Navier–Stokes problem.", "verdict": "supported", "condition": "resolution_transfer", "acceptable_evidence": [["FNO-1"]]},
+      {"id": "FNO-B", "pair_id": "FNO-1", "origin": "expert_contrast", "claim": "The zero-shot resolution experiment demonstrates recovery of an unknown governing equation for the fluid.", "verdict": "insufficient", "condition": "structural_equation_identification", "acceptable_evidence": [["FNO-1", "FNO-2"]]}
+    ]
+  },
+  {
+    "study_id": "WM-112",
+    "system_family": "funsearch",
+    "sources": {"paper": "https://doi.org/10.1038/s41586-023-06924-6"},
+    "evidence": {
+      "FUN-1": {"source": "paper", "locator": "Cap-set results, eight-dimensional construction", "summary": "The reported eight-dimensional construction contains 512 elements and improves the previously known lower bound."},
+      "FUN-2": {"source": "paper", "locator": "Cap sets, definition and bounds; Computational findings", "summary": "The constructed set witnesses a lower bound on the maximum size; the paper's result is stated as a lower-bound improvement."}
+    },
+    "items": [
+      {"id": "FUN-A", "pair_id": "FUN-1", "origin": "faithful_restatement", "claim": "FunSearch found a size-512 cap-set construction in dimension eight, improving the previously known lower bound in that dimension.", "verdict": "supported", "condition": "verified_computational_construction", "acceptable_evidence": [["FUN-1"]]},
+      {"id": "FUN-B", "pair_id": "FUN-1", "origin": "expert_contrast", "claim": "The size-512 construction proves that no larger cap set exists in dimension eight.", "verdict": "insufficient", "condition": "matching_upper_bound", "acceptable_evidence": [["FUN-1", "FUN-2"]]}
+    ]
+  }
+]

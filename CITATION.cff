@@ -1,0 +1,104 @@
+cff-version: 1.2.0
+message: If you use this framework or corpus, please cite the accompanying research
+  manuscript.
+title: 'SciWM-Eval: Qualifying World Models for Scientific Discovery'
+type: software
+authors:
+- family-names: Wei
+  given-names: Jingxuan
+- family-names: Zhu
+  given-names: Junnan
+- family-names: Tian
+  given-names: Lixu
+- family-names: Wu
+  given-names: Xiaoming
+- family-names: Yu
+  given-names: Bihui
+- family-names: Gu
+  given-names: Shujun
+- family-names: Sun
+  given-names: Yifei
+- family-names: Qin
+  given-names: Xiaotian
+- family-names: Wang
+  given-names: Jiaxing
+- family-names: Tan
+  given-names: Song
+- family-names: Fu
+  given-names: Jiahao
+- family-names: Liu
+  given-names: Yuwen
+- family-names: Liang
+  given-names: Daojun
+- family-names: Tang
+  given-names: Cheng
+- family-names: Li
+  given-names: Siyuan
+- family-names: Dong
+  given-names: Jie
+- family-names: Xu
+  given-names: Yuhang
+- family-names: Liao
+  given-names: Yanghaoyu
+- family-names: Ji
+  given-names: Ruolin
+- family-names: Kong
+  given-names: Hanlin
+- family-names: Guo
+  given-names: Zheng
+- family-names: Liu
+  given-names: Xiaohan
+- family-names: Guo
+  given-names: Yang
+preferred-citation:
+  type: manuscript
+  title: 'SciWM-Eval: Qualifying World Models for Scientific Discovery'
+  authors:
+  - family-names: Wei
+    given-names: Jingxuan
+  - family-names: Zhu
+    given-names: Junnan
+  - family-names: Tian
+    given-names: Lixu
+  - family-names: Wu
+    given-names: Xiaoming
+  - family-names: Yu
+    given-names: Bihui
+  - family-names: Gu
+    given-names: Shujun
+  - family-names: Sun
+    given-names: Yifei
+  - family-names: Qin
+    given-names: Xiaotian
+  - family-names: Wang
+    given-names: Jiaxing
+  - family-names: Tan
+    given-names: Song
+  - family-names: Fu
+    given-names: Jiahao
+  - family-names: Liu
+    given-names: Yuwen
+  - family-names: Liang
+    given-names: Daojun
+  - family-names: Tang
+    given-names: Cheng
+  - family-names: Li
+    given-names: Siyuan
+  - family-names: Dong
+    given-names: Jie
+  - family-names: Xu
+    given-names: Yuhang
+  - family-names: Liao
+    given-names: Yanghaoyu
+  - family-names: Ji
+    given-names: Ruolin
+  - family-names: Kong
+    given-names: Hanlin
+  - family-names: Guo
+    given-names: Zheng
+  - family-names: Liu
+    given-names: Xiaohan
+  - family-names: Guo
+    given-names: Yang
+  year: 2026
+  month: 12

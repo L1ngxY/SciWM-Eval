@@ -1,0 +1,47 @@
+{
+  "real_data": {
+    "development_studies": 7,
+    "development_claims": 14,
+    "evidence_fragments": 16,
+    "source_queue": 177
+  },
+  "real_test_status": "requires_independent_adjudication",
+  "emps": {
+    "source_git_blob": "7055d8de53ae193c9860c69f3e5630a51f0a54f2",
+    "measurement_rows": 10001
+  },
+  "simulation_splits_per_experiment": {
+    "train": 360,
+    "development": 120,
+    "test": 120
+  },
+  "mechanism": {
+    "seed_base": 10000,
+    "effects": [
+      -0.8,
+      -0.35,
+      0.35,
+      0.8
+    ],
+    "actions": [
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+    ],
+    "observation_noise_sd": 0.45,
+    "query_budget": 8
+  },
+  "selection": {
+    "seed_base": 20000,
+    "candidate_counts": [
+      8,
+      32,
+      128
+    ],
+    "screening_repeats": 3,
+    "validation_repeats": 3,
+    "utility_threshold": 0.5
+  }
+}

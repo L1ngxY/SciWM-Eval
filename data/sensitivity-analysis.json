@@ -1,0 +1,191 @@
+{
+  "corpus_freeze_date": "2026-09-19",
+  "manuscript_date": "2026-12-07",
+  "input_sha256": {
+    "corpus-index.csv": "48ad7043e2d6dcb7f3c37eefab1984df3953489e6cd650bfbd810af551a7ffc2",
+    "evidence-matrix.csv": "3bc9c65f2d826c3199f4f3a8409c1cabdca5916df682f3fa2e720bef60627093",
+    "claim-gate-audit.csv": "d568715fd0b12ddd2c4bd47c387ed2baed1f1533142a20f7a03d44a46356bb8d",
+    "claim-gate-summary.csv": "0e81618eefe988842acb2b3b2a966b2c74911186d14394592a5c2c90da1ff2ae"
+  },
+  "records": 177,
+  "record_gate_pairs": 1062,
+  "gate_totals": {
+    "forward": {
+      "yes": 149,
+      "no": 28,
+      "not_applicable": 0,
+      "applicable_n": 177,
+      "positive_percent": 84.180791
+    },
+    "intervention": {
+      "yes": 117,
+      "no": 60,
+      "not_applicable": 0,
+      "applicable_n": 177,
+      "positive_percent": 66.101695
+    },
+    "mechanism": {
+      "yes": 27,
+      "no": 150,
+      "not_applicable": 0,
+      "applicable_n": 177,
+      "positive_percent": 15.254237
+    },
+    "digital_twin": {
+      "yes": 12,
+      "no": 8,
+      "not_applicable": 157,
+      "applicable_n": 20,
+      "positive_percent": 60.0
+    },
+    "discovery_utility": {
+      "yes": 107,
+      "no": 70,
+      "not_applicable": 0,
+      "applicable_n": 177,
+      "positive_percent": 60.451977
+    },
+    "prospective_discovery": {
+      "yes": 9,
+      "no": 168,
+      "not_applicable": 0,
+      "applicable_n": 177,
+      "positive_percent": 5.084746
+    }
+  },
+  "subsets": [
+    {
+      "subset": "Broad archive",
+      "n": 177,
+      "excluded_ids": "",
+      "forward": 149,
+      "forward_percent": 84.180791,
+      "intervention": 117,
+      "intervention_percent": 66.101695,
+      "mechanism": 27,
+      "mechanism_percent": 15.254237,
+      "discovery_utility": 107,
+      "discovery_utility_percent": 60.451977,
+      "prospective_discovery": 9,
+      "prospective_discovery_percent": 5.084746
+    },
+    {
+      "subset": "Exclude conceptual/review",
+      "n": 160,
+      "excluded_ids": "WM-098;WM-119;WM-136;WM-137;WM-138;WM-142;WM-143;WM-144;WM-146;WM-147;WM-148;WM-149;WM-150;WM-154;WM-160;WM-161;WM-167",
+      "forward": 149,
+      "forward_percent": 93.125,
+      "intervention": 116,
+      "intervention_percent": 72.5,
+      "mechanism": 27,
+      "mechanism_percent": 16.875,
+      "discovery_utility": 90,
+      "discovery_utility_percent": 56.25,
+      "prospective_discovery": 9,
+      "prospective_discovery_percent": 5.625
+    },
+    {
+      "subset": "Also exclude evaluation methods",
+      "n": 158,
+      "excluded_ids": "WM-040;WM-048;WM-098;WM-119;WM-136;WM-137;WM-138;WM-142;WM-143;WM-144;WM-146;WM-147;WM-148;WM-149;WM-150;WM-154;WM-160;WM-161;WM-167",
+      "forward": 149,
+      "forward_percent": 94.303797,
+      "intervention": 114,
+      "intervention_percent": 72.151899,
+      "mechanism": 27,
+      "mechanism_percent": 17.088608,
+      "discovery_utility": 90,
+      "discovery_utility_percent": 56.962025,
+      "prospective_discovery": 9,
+      "prospective_discovery_percent": 5.696203
+    },
+    {
+      "subset": "Also exclude three disputed cases",
+      "n": 155,
+      "excluded_ids": "WM-021;WM-031;WM-040;WM-048;WM-092;WM-098;WM-119;WM-136;WM-137;WM-138;WM-142;WM-143;WM-144;WM-146;WM-147;WM-148;WM-149;WM-150;WM-154;WM-160;WM-161;WM-167",
+      "forward": 146,
+      "forward_percent": 94.193548,
+      "intervention": 112,
+      "intervention_percent": 72.258065,
+      "mechanism": 27,
+      "mechanism_percent": 17.419355,
+      "discovery_utility": 89,
+      "discovery_utility_percent": 57.419355,
+      "prospective_discovery": 9,
+      "prospective_discovery_percent": 5.806452
+    }
+  ],
+  "exact_patterns": [
+    {
+      "pattern": "forward+intervention+discovery_utility",
+      "n": 45
+    },
+    {
+      "pattern": "forward+intervention",
+      "n": 43
+    },
+    {
+      "pattern": "forward+discovery_utility",
+      "n": 17
+    },
+    {
+      "pattern": "discovery_utility",
+      "n": 16
+    },
+    {
+      "pattern": "forward+mechanism+discovery_utility",
+      "n": 11
+    },
+    {
+      "pattern": "forward",
+      "n": 9
+    },
+    {
+      "pattern": "forward+intervention+discovery_utility+prospective_discovery",
+      "n": 8
+    },
+    {
+      "pattern": "intervention",
+      "n": 6
+    },
+    {
+      "pattern": "forward+intervention+mechanism",
+      "n": 5
+    },
+    {
+      "pattern": "forward+mechanism",
+      "n": 5
+    },
+    {
+      "pattern": "forward+intervention+mechanism+discovery_utility",
+      "n": 5
+    },
+    {
+      "pattern": "intervention+discovery_utility",
+      "n": 4
+    },
+    {
+      "pattern": "none",
+      "n": 2
+    },
+    {
+      "pattern": "forward+intervention+mechanism+discovery_utility+prospective_discovery",
+      "n": 1
+    }
+  ],
+  "loop_discovery_intersection": {
+    "prospective_experiment": 51,
+    "physical_loop": 29,
+    "prospective_discovery": 9,
+    "both": 0,
+    "physical_only": 29,
+    "discovery_only": 9,
+    "neither": 139,
+    "neither_among_prospective_experiments": 13
+  },
+  "independent_replication": {
+    "not_verified": 162,
+    "not_reported": 15
+  },
+  "e5": 0
+}

@@ -1,0 +1,21 @@
+{
+  "rubric_version": "atlas-single-round-v1",
+  "cases": 3,
+  "candidate": {
+    "supported": 3
+  },
+  "discovery_qualification": {
+    "supported": 1,
+    "insufficient": 1,
+    "contradicted": 1
+  },
+  "unmet_conditions_across_cases": {
+    "discovery_object": 2,
+    "evidence_driven_update": 2,
+    "separated_validation": 2,
+    "model_guided_operation": 1
+  },
+  "qualified_cases": [
+    "ATLAS-MECHANISM"
+  ]
+}

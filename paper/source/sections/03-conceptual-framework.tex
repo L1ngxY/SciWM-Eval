@@ -1,0 +1,77 @@
+\section{Conceptual Framework}
+\label{sec:concept}
+
+\subsection{Scope and Definition}
+
+Establishing when a model warrants a discovery claim begins with separating generic world modeling from scientific representation. A world model represents an environment through a state and an operator that predicts how that state, or its observable consequences, evolves. In machine learning, such models drive imagined rollouts, planning, and control \cite{backgroundwm124,luan_ph-dreamer_2026}. Scientific inquiry imposes stricter semantic commitments: the state corresponds to meaningful physical variables or latent quantities, the operator answers a scientific query regarding dynamics, response, intervention, or structure, and validation delimits the domain of support for that query. Together, these commitments separate predictive from explanatory representations and ground each model in application-specific validation \cite{posner_observation_2026}.
+
+A \emph{candidate scientific world model} satisfies two minimum conditions: it represents a scientific state and implements a dynamics or response operator for at least one evaluated scientific query. This boundary excludes static predictors that leave transitions, responses, or scientific actions unspecified, while encompassing neural operators \cite{lu_learning_2021,li_fourier_2021}, perturbation models \cite{kugelgen_extrapolation_2026,jiang_learning_2026}, equation-discovery systems \cite{brunton_discovering_2016,ruan_discovering_2026}, digital twins \cite{ovaskainen_digital_2026}, and closed-loop laboratories \cite{szymanski_autonomous_2023}.
+
+Scientific discovery introduces a validated advance in scientific knowledge or experimental capability: proposing a candidate object \cite{merchant_scaling_2023,dauparas_robust_2022}, identifying an empirical regularity or explanatory structure \cite{ruan_discovering_2026,cranmer_discovering_2020}, discriminating competing theories \cite{elteto_atlas_2026}, or enabling an experiment that establishes a previously unsupported result \cite{szymanski_autonomous_2023}. Predictive accuracy alone does not establish such a contribution. Qualification turns on four questions: what becomes newly testable, what evidence returns, what model content updates, and how separated testing validates the result.
+
+This boundary separates three overlapping roles. A \emph{scientific model} represents or predicts a domain; a \emph{discovery process} generates and tests a new object or claim; and a \emph{scientific-discovery world model} links the two by using a state--operator representation to guide action or inference, ingest returning evidence, update named model content, and support a bounded discovery claim.
+
+This study establishes the following working definition:
+\begin{quote}
+\emph{A scientific-discovery world model is an auditable state--operator model that represents a scientific system, targets an explicit discovery object, guides a scientific action or inference, receives evidence through a specified experimental or observational loop, updates named model content, and validates the resulting claim under a separated, domain-appropriate test.}
+\end{quote}
+This normative definition states the evidential commitments of the term rather than summarizing the frequency of existing systems. That loop spans computational, physical, monitoring, or epistemic settings and requires no robotic hardware. Separated validation governs the separation among generation, selection, and testing; cross-laboratory verification constitutes the stronger condition of independent replication.
+
+\subsection{Discovery Objects}
+
+Scientific discovery spans six distinct output types, and required evidence depends on the targeted discovery object (Table~\ref{tab:discovery-objects}). Candidate or artifact discovery proposes a material, molecule, protein, design, or function and tests whether it satisfies a target criterion \cite{szymanski_autonomous_2023,dauparas_robust_2022}. Phenomenon discovery establishes a previously unsupported empirical regularity. Law recovery identifies a compact symbolic relation within a specified search space \cite{brunton_discovering_2016,ruan_discovering_2026}. Mechanism discovery identifies an executable explanatory structure that withstands comparison against plausible alternatives \cite{elteto_atlas_2026,posner_observation_2026}. Theory revision alters the hypothesis space or explanatory relations governing observations. Computational construction produces a novel mathematical or algorithmic object verified independently of generation \cite{romera-paredes_mathematical_2024}.
+
+\begin{table}[tbp]
+\caption{Scientific discovery objects and their minimum evidential questions.}
+\label{tab:discovery-objects}
+\centering
+\WMTableSetup
+\begin{tabularx}{\linewidth}{@{}M{.18\linewidth}M{.24\linewidth}XM{.25\linewidth}@{}}
+\toprule
+\WMTableHeader
+\textbf{Discovery object} & \textbf{Model output} & \textbf{Minimum validation question} & \textbf{Common overclaim} \\
+\midrule
+Candidate or~artifact & Material, molecule, protein, design, or~function & Does a \textbf{separated protocol test} the proposed object \textbf{after~selection}? & \textbf{High predicted score} treated as~discovery \\
+Phenomenon & Empirical pattern or response~regime & Does the pattern hold under \textbf{prospective or independent~observation}? & \textbf{Benchmark regularity} treated as a new~phenomenon \\
+Law or~equation & Symbolic relation, invariant, or governing~term & Is the relation predictive and stable \textbf{beyond the recovery~data}? & Rediscovery under a \textbf{closed library} treated as open~discovery \\
+Mechanism & Executable causal or dynamical~structure & Does testing evaluate \textbf{alternatives, identifiability, and falsifying~predictions}? & \textbf{Interpretability} treated as~mechanism \\
+Theory~revision & Changed hypothesis set or explanatory~relations & Does \textbf{discriminating evidence} alter the represented scientific~structure? & \textbf{Parameter refitting} treated as theory~change \\
+Computational construction & Verifiable mathematical or algorithmic~object & Does verification establish correctness or utility \textbf{independently~of~generation}? & \textbf{Generated output} treated as validated~construction \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Multiple discovery objects often coexist within a single study: an autonomous laboratory discovers a material candidate while leaving the underlying mechanism unresolved \cite{szymanski_autonomous_2023}; an equation-discovery system recovers a governing law without running a physical experiment \cite{ruan_discovering_2026}; and a theory learner revises its hypothesis ensemble without synthesizing a new artifact \cite{elteto_atlas_2026}. Every discovery claim therefore states its intended discovery object explicitly.
+
+\subsection{Qualification Criteria}
+
+Table~\ref{tab:layered-concept} organizes qualification around two comparison classes and two claim attributes rather than a four-stage hierarchy, complementing the working definition's requirements for an evidence loop, a named update target, and separated validation.
+
+\begin{table}[tbp]
+\caption{Qualification classes and claim attributes for scientific-discovery world models.}
+\label{tab:layered-concept}
+\centering
+\WMTableSetup
+\begin{tabularx}{\linewidth}{@{}M{.22\linewidth}M{.285\linewidth}XM{.235\linewidth}@{}}
+\toprule
+\WMTableHeader
+\textbf{Class or attribute} & \textbf{Defining condition} & \textbf{Admissible role} & \textbf{Remaining boundary} \\
+\midrule
+\multicolumn{4}{@{}c@{}}{\textit{Comparison classes}} \\
+\midrule
+Candidate~class & Scientific state, dynamics or response operator, and \textbf{evaluated~query} & Represents or predicts a scientific~domain & Outside the discovery boundary \textbf{until a discovery role is~established} \\
+Discovery-\allowbreak oriented~class & \textbf{Generates candidates} or guides measurements, experiments, or~decisions & Assists or directs a discovery~process & \textbf{Provisional} until a \textbf{named object or claim passes~validation} \\
+\midrule
+\multicolumn{4}{@{}c@{}}{\textit{Claim attributes}} \\
+\midrule
+Discovery-validated attribute & Links a model-guided proposal or inference to a \textbf{separated~test} & Supports a bounded discovery~contribution & Full qualification also requires \textbf{evidence to update named model~content} \\
+Theory-revising attribute & Uses discriminating evidence to \textbf{alter represented variables, relations, mechanisms, or model classes}, then \textbf{validates the~revision} & Supports structural change in a scientific~representation & Reweighting fixed hypotheses is \textbf{epistemic updating, not structural~revision} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+These distinctions resolve two recurring conflations. First, a separated test validates a model-generated artifact even when no evidence returns to the generating model; this framework terms that outcome a \emph{discovery contribution}, reserving \emph{scientific-discovery world model} for systems that also ingest returning evidence through a specified loop and update named model content. Second, theory revision imposes a stricter standard than epistemic updating because discriminating evidence alters represented scientific structure rather than state, parameters, policy, or weights over a fixed hypothesis set.
+
+The same boundary clarifies the role of foundation models and scientific agents. Although they supply representations, retrieval, code generation, planning, and tool coordination \cite{backgroundwm013,backgroundwm040,backgroundwm041,backgroundwm043,guan_are_2026,boiko_autonomous_2023}, qualification depends on the scientific state, operator, action, update target, and validation exposed by the integrated system. Workflow orchestration alone does not establish a discovery claim.
+
+Operational qualification requires source-located answers to six questions---two establishing the candidate world-model baseline and four testing the discovery claim: What state and operator does the system represent? What discovery object does it propose? What action or inference does the model guide? What evidence returns? What model content updates? What separated test validates the claim? Leaving any question unanswered leaves qualification undetermined: a prospective-discovery pass falls short when no evidence returns to update the model, and a closed loop falls short when no novel object or knowledge claim passes validation. To evaluate how concrete architectures expose or omit these six elements, Section~\ref{sec:methods} decomposes modeling approaches into an inspectable component vector before Section~\ref{sec:atlas} formalizes claim-specific gates and Section~\ref{sec:cases} applies the full six-question test to primary sources.

@@ -1,0 +1,14 @@
+{"id": "PSE-A", "pair_id": "PSE-1", "verdict": "supported", "condition": "bounded_equation_recovery", "acceptable_evidence": [["PSE-1", "PSE-2"]], "status": "draft_single_pass"}
+{"id": "PSE-B", "pair_id": "PSE-1", "verdict": "insufficient", "condition": "prospective_discriminating_validation", "acceptable_evidence": [["PSE-2"]], "status": "draft_single_pass"}
+{"id": "ATL-A", "pair_id": "ATL-1", "verdict": "supported", "condition": "simulated_mechanism_recovery", "acceptable_evidence": [["ATL-1", "ATL-2"]], "status": "draft_single_pass"}
+{"id": "ATL-B", "pair_id": "ATL-1", "verdict": "contradicted", "condition": "validation_population", "acceptable_evidence": [["ATL-3"], ["ATL-2"]], "status": "draft_single_pass"}
+{"id": "ALAB-A", "pair_id": "ALAB-1", "verdict": "supported", "condition": "physical_feedback_and_phase_confirmation", "acceptable_evidence": [["ALAB-1", "ALAB-2"]], "status": "draft_single_pass"}
+{"id": "ALAB-B", "pair_id": "ALAB-1", "verdict": "insufficient", "condition": "product_level_novelty", "acceptable_evidence": [["ALAB-2", "ALAB-3"]], "status": "draft_single_pass"}
+{"id": "BIRD-A", "pair_id": "BIRD-1", "verdict": "supported", "condition": "independent_forecast_comparison", "acceptable_evidence": [["BIRD-1"]], "status": "draft_single_pass"}
+{"id": "BIRD-B", "pair_id": "BIRD-1", "verdict": "insufficient", "condition": "causal_identification", "acceptable_evidence": [["BIRD-1", "BIRD-2"]], "status": "draft_single_pass"}
+{"id": "SINDY-A", "pair_id": "SINDY-1", "verdict": "supported", "condition": "known_equation_recovery", "acceptable_evidence": [["SINDY-1", "SINDY-2"]], "status": "draft_single_pass"}
+{"id": "SINDY-B", "pair_id": "SINDY-1", "verdict": "contradicted", "condition": "specified_search_space", "acceptable_evidence": [["SINDY-1", "SINDY-2"]], "status": "draft_single_pass"}
+{"id": "FNO-A", "pair_id": "FNO-1", "verdict": "supported", "condition": "resolution_transfer", "acceptable_evidence": [["FNO-1"]], "status": "draft_single_pass"}
+{"id": "FNO-B", "pair_id": "FNO-1", "verdict": "insufficient", "condition": "structural_equation_identification", "acceptable_evidence": [["FNO-1", "FNO-2"]], "status": "draft_single_pass"}
+{"id": "FUN-A", "pair_id": "FUN-1", "verdict": "supported", "condition": "verified_computational_construction", "acceptable_evidence": [["FUN-1"]], "status": "draft_single_pass"}
+{"id": "FUN-B", "pair_id": "FUN-1", "verdict": "insufficient", "condition": "matching_upper_bound", "acceptable_evidence": [["FUN-1", "FUN-2"]], "status": "draft_single_pass"}

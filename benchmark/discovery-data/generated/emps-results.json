@@ -1,0 +1,40 @@
+{
+  "source": "https://github.com/intell-sci-comput/PSE/blob/main/data/emps/emps.csv",
+  "source_git_blob": "7055d8de53ae193c9860c69f3e5630a51f0a54f2",
+  "split": {
+    "train_rows": 5000,
+    "test_rows": 5001
+  },
+  "target": "acceleration supplied in the PSE preprocessed dataset",
+  "test_scope": "chronological holdout in one supplied record",
+  "results": {
+    "mean": {
+      "coefficients": {
+        "bias": -0.024928016326522726
+      },
+      "train_rmse": 0.41358206601397646,
+      "test_rmse": 0.4232478330013256
+    },
+    "linear": {
+      "coefficients": {
+        "bias": 0.06048300697335215,
+        "position": -0.11437137246901674,
+        "velocity": -3.9995980718935873,
+        "force": 0.35426851670890724
+      },
+      "train_rmse": 0.08859401208879544,
+      "test_rmse": 0.10482884640130033
+    },
+    "linear_plus_coulomb": {
+      "coefficients": {
+        "bias": 0.05305841771984321,
+        "position": -0.12923864962774828,
+        "velocity": -2.1526178814353765,
+        "force": 0.3677887515171735,
+        "velocity_sign": -0.20766256644370862
+      },
+      "train_rmse": 0.024393685856108526,
+      "test_rmse": 0.02906283777744853
+    }
+  }
+}

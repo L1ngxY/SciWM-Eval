@@ -1,0 +1,35 @@
+﻿id,study,condition,status,value,evidence_ids,reason
+ATLAS-MECHANISM,WM-021,scientific_state,supported,1,ATL-T1|ATL-T2|ATL-T4,模型表征模拟智能体的行为轨迹和内部计算状态，评估涵盖行为、计算图和状态动态。
+ATLAS-MECHANISM,WM-021,response_operator,supported,1,ATL-T1|ATL-T2|ATL-T4,训练出的 DisRNN 能预测智能体的行为，并在留出实验上用行为似然进行评估。
+ATLAS-MECHANISM,WM-021,discovery_object,supported,1,ATL-T2|ATL-F1,发现对象是模拟 Q-learning 智能体的计算图，报告的是已知真值机制的有界恢复。
+ATLAS-MECHANISM,WM-021,model_guided_operation,supported,1,ATL-T3|ATL-T2,候选模型的预测分歧实际用于挑选随后执行的实验。
+ATLAS-MECHANISM,WM-021,evidence_driven_update,supported,1,ATL-T1|ATL-T3,实验结果加入数据集后，从头训练并重新选择稀疏 DisRNN 假设集合。
+ATLAS-MECHANISM,WM-021,separated_validation,supported,1,ATL-T2|ATL-T4|ATL-F1,行为预测在另设的手工实验组上评估，并把恢复的计算图与模拟真值比较。
+ATLAS-MECHANISM,WM-021,out_of_sample_prediction,supported,1,ATL-T2|ATL-T4,留出实验的行为似然用于检验模型对 Q-learning 行为的预测。
+ATLAS-MECHANISM,WM-021,changed_condition,insufficient,,ATL-T3|ATL-T4,题包描述了按分歧选实验和手工留出实验，但未具体列出改变的条件及可支持的干预范围。
+ATLAS-MECHANISM,WM-021,intervention_validation,insufficient,,ATL-T3|ATL-T4|ATL-T2,题包给出留出行为评估，但没有把干预条件、该条件下的响应及验证结果逐一对应起来。
+ATLAS-MECHANISM,WM-021,executable_structure,supported,1,ATL-T1|ATL-T2,稀疏循环网络是可执行的候选机制，评测包括其计算图与状态动态。
+ATLAS-MECHANISM,WM-021,discriminating_test,supported,1,ATL-T2|ATL-F1|ATL-T4,恢复结构直接对照模拟真值计算图，并在留出实验上评估行为，构成边界明确的结构恢复检验。
+ATLAS-MECHANISM,WM-021,tested_utility,supported,1,ATL-T2|ATL-F1|ATL-T4,研究以随机选实验为对照，报告了同类模拟任务中主动选实验对结构恢复和样本效率的收益。
+PSE-EMPS-LAW,WM-031,scientific_state,supported,1,PSE-T1|PSE-F1,论文明确给出关节位移、速度、加速度与输入力等物理量。
+PSE-EMPS-LAW,WM-031,response_operator,supported,1,PSE-T1|PSE-T2|PSE-F1,恢复出的表达式将位移、速度和力映射到加速度，并报告了预测误差。
+PSE-EMPS-LAW,WM-031,discovery_object,insufficient,,PSE-T1|PSE-T2,对象可定位到一条 EMPS 符号方程，但题包描述的是在已有参考定律和预设函数库下做方程恢复。新物理定律所代表的知识增量未获说明。
+PSE-EMPS-LAW,WM-031,model_guided_operation,supported,1,PSE-T1|PSE-T2|PSE-F1,符号回归实际从预设算子中搜索加速度表达式，图中给出了由 PSE 得到的具体方程。
+PSE-EMPS-LAW,WM-031,evidence_driven_update,insufficient,,PSE-T1|PSE-T2,题包显示使用固定实验数据的训练集与测试集，未给出候选提出后返回的新证据如何改变候选方程或模型。
+PSE-EMPS-LAW,WM-031,separated_validation,insufficient,,PSE-T1|PSE-T2|PSE-F1,留出数据验证了加速度预测，题包未展示针对新定律开展的前瞻分离验证。
+PSE-EMPS-LAW,WM-031,out_of_sample_prediction,supported,1,PSE-T1|PSE-T2|PSE-F1,正文记录训练与测试划分，图 5c 给出代表性方程的预测结果，RMSE 为 0.027。
+PSE-EMPS-LAW,WM-031,executable_structure,supported,1,PSE-F1|PSE-T1,图 5c 的速度、外力和速度符号项构成可直接计算加速度的表达式。
+PSE-EMPS-LAW,WM-031,discriminating_test,insufficient,,PSE-T1|PSE-T2|PSE-F1,题包比较候选表达式的预测表现，未报告能排除替代物理解释的检验，也未证明恢复结构与参考机制独立一致。
+PSE-EMPS-LAW,WM-031,proposal_before_validation,insufficient,,PSE-T1|PSE-T2,同一批实验数据的训练测试划分可支持回顾性评估，题包未记录候选定律锁定后如何进入前瞻性验证。
+PSE-EMPS-LAW,WM-031,auditable_novelty,insufficient,,PSE-T1|PSE-F1,参考方程和摩擦项已有先验来源。题包没有说明新方程相对已知物理知识有哪些可验证的新内容。
+FNO-RESOLUTION,WM-096,scientific_state,supported,1,FNO-T1|FNO-T3,研究使用具有明确物理含义的流体涡量场作为预测变量。
+FNO-RESOLUTION,WM-096,response_operator,supported,1,FNO-T1|FNO-T2,傅里叶神经算子把较早时段的涡量映射到后续时段的涡量。
+FNO-RESOLUTION,WM-096,discovery_object,contradicted,0,FNO-T1|FNO-T2|FNO-T3,该实验明确以预设的 Navier–Stokes 方程为预测任务，在不同网格上评估同一解算映射。报告对象是分辨率迁移表现，题设的未知流体机制并非该实验产出的对象。
+FNO-RESOLUTION,WM-096,model_guided_operation,insufficient,,FNO-T1|FNO-T2,FNO 确实生成预测场，但题包未记录它引导了哪项识别新流体机制的科学操作。
+FNO-RESOLUTION,WM-096,evidence_driven_update,insufficient,,FNO-T2|FNO-T3,零样本迁移记录了训练后直接换网格评估，没有记录回传证据驱动机制或模型内容更新。
+FNO-RESOLUTION,WM-096,separated_validation,insufficient,,FNO-T2|FNO-T3|FNO-F1,较细网格与真值的比较验证了预测迁移，未提供针对未知流体机制的分离检验。
+FNO-RESOLUTION,WM-096,out_of_sample_prediction,supported,1,FNO-T2|FNO-T3|FNO-F1,模型在 64×64×20 网格训练后，直接在未训练过的 256×256×80 网格对照真值评估。
+FNO-RESOLUTION,WM-096,executable_structure,insufficient,,FNO-T1|FNO-T2,可执行的是预测算子，而且生成任务的流体方程事先给定，题包没有给出新机制的可执行结构。
+FNO-RESOLUTION,WM-096,discriminating_test,insufficient,,FNO-T2|FNO-F1,图文展示了预测场和真值场的比较，未设置竞争流体机制或区分它们的实验。
+FNO-RESOLUTION,WM-096,proposal_before_validation,insufficient,,FNO-T2|FNO-T3,记录中有模型训练与网格迁移验证流程，未记录任何在验证之前提交的新机制提案。
+FNO-RESOLUTION,WM-096,auditable_novelty,insufficient,,FNO-T1|FNO-T2,证据支持数值预测能力上的分辨率迁移，没有提供新流体机制的具体内容或新颖性依据。

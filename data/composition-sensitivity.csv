@@ -1,0 +1,5 @@
+subset,n,excluded_ids,forward,forward_percent,intervention,intervention_percent,mechanism,mechanism_percent,discovery_utility,discovery_utility_percent,prospective_discovery,prospective_discovery_percent
+Broad archive,177,,149,84.180791,117,66.101695,27,15.254237,107,60.451977,9,5.084746
+Exclude conceptual/review,160,WM-098;WM-119;WM-136;WM-137;WM-138;WM-142;WM-143;WM-144;WM-146;WM-147;WM-148;WM-149;WM-150;WM-154;WM-160;WM-161;WM-167,149,93.125,116,72.5,27,16.875,90,56.25,9,5.625
+Also exclude evaluation methods,158,WM-040;WM-048;WM-098;WM-119;WM-136;WM-137;WM-138;WM-142;WM-143;WM-144;WM-146;WM-147;WM-148;WM-149;WM-150;WM-154;WM-160;WM-161;WM-167,149,94.303797,114,72.151899,27,17.088608,90,56.962025,9,5.696203
+Also exclude three disputed cases,155,WM-021;WM-031;WM-040;WM-048;WM-092;WM-098;WM-119;WM-136;WM-137;WM-138;WM-142;WM-143;WM-144;WM-146;WM-147;WM-148;WM-149;WM-150;WM-154;WM-160;WM-161;WM-167,146,94.193548,112,72.258065,27,17.419355,89,57.419355,9,5.806452

@@ -1,0 +1,74 @@
+\section{Comparative Case Studies}
+\label{sec:cases}
+
+Four comparative cases examine distinct discovery objects, update targets, and loop types through the same six questions: What state does the system represent? What operator does it learn or search? What action does the model guide? What evidence returns? What model content updates? Which claim passes validation? Source-level case interpretations remain separate from archived gate labels, which preserve historical coding without overriding primary-source evidence.
+
+\subsection{Law Recovery}
+
+Parallel symbolic enumeration (PSE; WM-031) targets explicit physical laws \cite{ruan_discovering_2026}. Its state comprises measured input--output variables, and its candidate operators are symbolic expressions represented as operator trees with fitted constants. By enumerating expressions in parallel and filtering candidates by numerical error, expression complexity, duplicate removal, and coefficient optimization \cite{ruan_discovering_2026}, PSE casts law recovery as a transparent search over executable structures.
+
+Here, the discovery object is an equation, and returning evidence updates the candidate set and its ranking rather than a physical experimental policy. Benchmarks spanning more than 200 synthetic and experimental symbolic-regression tasks evaluate exact recovery, numerical error, complexity, runtime, and noise robustness, establishing equation recovery within the specified variables and expression grammar \cite{ruan_discovering_2026}.
+
+That architecture simultaneously bounds the warranted claim. PSE searches a prescribed expression grammar under a complexity ceiling on retrospective benchmark data \cite{ruan_discovering_2026}: multiple symbolic forms remain compatible with noisy observations, and retrospective evaluation closes no active falsification loop. The study therefore establishes scalable recovery of compact equations within its evaluated search space, whereas establishing a new physical law requires prospective measurements and external scientific validation. Furthermore, the archived intervention pass for WM-031 lacks a condition-specific rationale, as equation recovery, noise benchmarks, and extrapolation splits do not establish a validated intervention interface. Case-level evaluation therefore retains bounded equation recovery while leaving both a newly validated physical law and complete discovery qualification unestablished.
+
+\subsection{Hypothesis Discrimination}
+
+Active Theory Learning for Automated Science (ATLAS; WM-021) targets theory discrimination rather than single-trajectory prediction \cite{elteto_atlas_2026}. It represents candidate cognitive mechanisms through an ensemble of sparse disentangled recurrent neural networks (DisRNNs), each inducing behavioral predictions across temporally structured bandit tasks. At each step, the system selects experiments where candidate models diverge, observes the simulated agent's choices and rewards, and updates the theory ensemble~\cite{elteto_atlas_2026}.
+
+This loop integrates mechanism representation, ensemble uncertainty, intervention design, and epistemic updating. Returning observations trigger training sparse DisRNNs from scratch and reselecting the hypothesis ensemble \cite{elteto_atlas_2026}, altering effective computational connectivity within the model family rather than simply reweighting a fixed list of theories. Across behavioral, structural, and computational similarity metrics, ATLAS improves sample efficiency over random experimentation and matches expert-designed baselines, establishing active hypothesis discrimination within the simulated model family \cite{elteto_atlas_2026}.
+
+Its experimental setting defines an equally clear boundary. Because experiments query in silico reinforcement-learning agents within a sparse recurrent architecture, ATLAS demonstrates an epistemic loop under known synthetic ground truth rather than establishing a novel empirical theory of human cognition or prospective laboratory discovery. Primary-source inspection documents optimized reward schedules and execution (Sections 3.1--3.2), retrained hypothesis ensembles (Section 3.3), and held-out behavioral, structural, and computational evaluations (Section 4.2; Figures 1, 4, and 5) \cite{elteto_atlas_2026}. Under the criteria in Section~\ref{sec:atlas}, these elements provide bounded evidence for intervention selection, mechanism recovery within the simulated family, and discovery utility; case-level interpretation therefore departs from the archived negative labels for these three gates while leaving historical corpus totals unchanged.
+
+\subsection{Autonomous Synthesis}
+
+A-Lab (WM-092) targets inorganic material candidates through a physical synthesis loop \cite{szymanski_autonomous_2023}. Its representation couples target crystal structures, precursor sets, heating profiles, diffraction patterns, phase fractions, and density-functional reaction intermediates. Text-mined synthesis recipes initialize precursor and temperature proposals; robotic weighing, mixing, heating, grinding, and X-ray diffraction (XRD) execute and measure each run; and the ARROWS$^{3}$ model ingests failed and successful outcomes to update subsequent precursor and temperature selections \cite{szymanski_autonomous_2023}.
+
+Across 17 days of operation, the corrected study reports 353 experiments targeting 57 inorganic materials \cite{szymanski_autonomous_2023}. Following manual reanalysis of diffraction patterns, the 2026 author correction confirms 36 of the 40 originally reported synthesis successes while leaving four cases inconclusive from XRD alone. Active learning raises synthesis yields across nine targets, including six targets where initial literature-mined recipes yield zero target phase \cite{szymanski_autonomous_2023}. These outcomes establish autonomous synthesis and candidate verification within the specified platform and target list; as the correction notes, confirmed targets represent compounds new to the prediction workflow rather than compounds necessarily new to science, and XRD phase confirmation alone establishes neither functional characterization nor independent replication.
+
+Experimental feedback updates reaction-pathway records and condition-selection rules---identifying intermediate reactions and thermal regimes to favor or avoid \cite{szymanski_autonomous_2023}---without revising a mechanistic theory of solid-state synthesis. Target selection operates under human-specified stability filters and platform constraints without a randomized equal-budget benchmark against human chemists, bounding the supported claim to physical closed-loop synthesis of targeted inorganic phases within a constrained search space. At the same time, lacking cross-laboratory replication or mechanism recovery does not by itself justify the archived prospective-discovery non-pass: strict discovery qualification turns on product-level novelty and separation among candidate selection, adaptive synthesis, and confirmatory characterization. Because primary records leave that product-level separation open, case-level assessment leaves full discovery qualification undetermined without reading the archived non-pass as proof of zero discovery; independent replication and mechanistic explanation remain distinct higher-bar criteria.
+
+\subsection{Ecological Monitoring}
+
+The biodiversity digital twin (WM-068) models species distributions alongside the observation process governing continuous citizen-science streams \cite{ovaskainen_digital_2026}. Its operator is a continuously updated distribution model coupled to acoustic detections, spatial sampling, and observation-bias correction; incoming observations update classification and distribution estimates while independent splits evaluate predictive accuracy~\cite{ovaskainen_digital_2026}.
+
+This architecture closes a persistent monitoring loop tied to a real ecological system across two years of observations and roughly 15 million bird detections \cite{ovaskainen_digital_2026}. The frozen ledger codes WM-068 as S5/E4 with passes on forward modeling, digital-twin status, and discovery utility, where archived discovery utility encompasses monitoring and synchronization value. Primary-source evaluation demonstrates predictive gains from continuous updating while explicitly separating distribution mapping from causal driver identification or management prescription \cite{ovaskainen_digital_2026}, establishing neither a controlled downstream intervention benefit nor a novel discovery object.
+
+Across this monitoring loop, incoming data update state estimates and model parameters to track shifting species distributions, without establishing controlled interventions, identifiable mechanisms, or independently replicated discoveries \cite{ovaskainen_digital_2026}. Continuous real-world synchronization thus delivers operational forecasting utility while leaving discovery claims open.
+
+\subsection{Cross-Case Comparison}
+
+Figure~\ref{fig:case-evidence-pathways} maps how each case converts observations into distinct model updates and bounded claims, and Table~\ref{tab:case-comparison} contrasts their resulting evidence boundaries.
+
+\begin{figure}[!tb]
+\centering
+\includegraphics[width=\linewidth]{fig08-case-evidence-pathways.pdf}
+\caption{Evidence pathways across the four comparative cases. PSE ranks candidate equations within a prescribed grammar; ATLAS retrains and reselects a hypothesis ensemble in simulation; A-Lab updates reaction-pathway records and synthesis choices through physical experiments; and the biodiversity twin updates state estimates and parameters through continuous observations. Right-hand cards pair each pathway with its supported claim and evidence boundary.}
+\Description{Two computational pathways are shown above a physical synthesis loop and an ecological monitoring loop. Four color-matched cards at right identify the supported claim and evidence boundary for each case.}
+\label{fig:case-evidence-pathways}
+\end{figure}
+
+\begin{table}[tbp]
+\caption{Cross-case comparison of discovery pathways.}
+\label{tab:case-comparison}
+\centering
+\WMTableSetup
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.26}
+\begin{tabularx}{\linewidth}{@{}M{.16\linewidth}M{.26\linewidth}M{.275\linewidth}X@{}}
+\toprule
+\WMTableHeader
+\textbf{Case} & \textbf{Discovery object and action} & \textbf{Update target and loop} & \textbf{Evidence boundary} \\
+\midrule
+PSE~\cite{ruan_discovering_2026} & Candidate equation; \textbf{enumerate and rank symbolic~expressions} & \textbf{Candidate set and~fitted constants}; computational~search & Prescribed expression grammar and \textbf{retrospective~validation} \\
+ATLAS~\cite{elteto_atlas_2026} & Candidate mechanisms; \textbf{select discriminating~experiments} & Retrained and reselected ensemble; \textbf{simulated epistemic~loop} & Simulated agents and a \textbf{restricted hypothesis~family} \\
+A-Lab~\cite{szymanski_autonomous_2023} & Inorganic material target; \textbf{execute synthesis~conditions} & \textbf{Reaction-path knowledge and policy}; physical~experiment & Platform and target limits; \textbf{same-team~confirmation} \\
+Biodiversity twin~\cite{ovaskainen_digital_2026} & Ecological state and predictive regularity; \textbf{sustain sensing and~monitoring} & \textbf{State and parameters}; real-world~monitoring & Prediction and synchronization \textbf{without controlled mechanism~test} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Four cross-case regularities distinguish these empirical pathways. First, narrowing a candidate set establishes prioritization rather than discovery until separated validation tests the selected object. Second, informative interventions either separate competing explanations or reduce decision-relevant uncertainty about the target object. Third, the update target governs what a closed loop establishes: state and parameter updates establish synchronization, policy and candidate-set updates guide search, hypothesis reweighting performs epistemic updating, and structural revision establishes representation change. Fourth, validation matches the target object: synthesis characterization tests an artifact, discriminating experiments test mechanisms within a model family, and independent replication tests transport beyond the source platform.
+
+Consequently, no single capability scale determines discovery status: PSE recovers explicit symbolic structure without closing a physical loop; A-Lab closes a physical synthesis loop without revising solid-state theory; ATLAS revises candidate mechanisms within a simulated family; and the biodiversity twin sustains real-world synchronization while updating state and parameters \cite{ruan_discovering_2026,szymanski_autonomous_2023,elteto_atlas_2026,ovaskainen_digital_2026}. Qualification requires a joint profile across discovery object, operation, update target, loop type, and validation evidence.
+
+Applying the six qualification questions draws four distinct evidential boundaries: PSE validates symbolic recovery rather than a new physical law; ATLAS closes an epistemic loop over synthetic mechanisms without establishing empirical novelty beyond its simulation benchmark; A-Lab closes a physical synthesis loop whose full discovery qualification awaits product-specific novelty and separated confirmation; and the biodiversity twin updates continuously and passes held-out forecasting tests without proposing a novel discovery object. Together, the four cases demonstrate how the six-element standard separates capabilities that single-axis labels conflate---and why three of the four diverge from coarse archived gates---motivating the corpus-wide baseline, packet-grounded \emph{Sci-Bench} audit, and controlled diagnostic experiments in Section~\ref{sec:evidence}.

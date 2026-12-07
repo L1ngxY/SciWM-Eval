@@ -1,0 +1,107 @@
+\appendix
+\setcounter{table}{0}
+\renewcommand{\thetable}{A.\arabic{table}}
+
+\section{Thematic Scope of the 177-Record Corpus}
+\label{app:literature-scope}
+
+This appendix maps the thematic scope of the 177-record corpus across the scientific problems addressed in the analyzed records: representing dynamics, recovering equations, reasoning about interventions, maintaining digital twins, selecting experiments, designing candidates, and coordinating scientific workflows. These groupings organize thematic navigation rather than introducing a separate evidence classification---individual studies often span multiple themes, external contextual sources remain outside the 177-record denominator, and qualification or claim-gate status follows the criteria in Sections~\ref{sec:review-protocol} and~\ref{sec:evidence}.
+
+Table~\ref{tab:literature-scope} indexes all 177 corpus records by primary theme, and the following eight subsections summarize the scope of each thematic group.
+
+\subsection{Scientific discovery: concepts and perspectives}
+
+Conceptual and perspective articles frame the relationship among scientific world models, autonomous discovery, and domain-specific inquiry. Studies of mechanistic, biomedical, and clinical world models situate the modeling problem across scientific and medical settings, while broader perspectives on automated discovery, the Nobel Turing Challenge, materials informatics, and coupled computing--robotics systems articulate the organization of model-guided science. Together, these sources establish domain scope and terminology rather than demonstrating operational discovery systems.
+
+\begin{table}[!tb]
+\caption{Thematic overview of the 177-record corpus.}
+\label{tab:literature-scope}
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.20}
+\begin{threeparttable}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\hangindent=2.1em\hangafter=1\arraybackslash}m{0.24\linewidth} M{0.295\linewidth} >{\centering\arraybackslash}m{0.042\linewidth} X@{}}
+\toprule
+\textcolor{PaperBlue}{\textbf{Primary theme}} & \textcolor{PaperBlue}{\textbf{Coverage}} & \textcolor{PaperBlue}{\textbf{$n$}} & \textcolor{PaperBlue}{\textbf{Reference index}} \\
+\midrule
+\ThemeBadge{A.1}{Concepts and~perspectives} & World-model concepts, automated discovery, and scientific~perspectives & 8 & \cite{posner_observation_2026,wang_towards_2026,fan_medical_2026,kitano_nobel_2021,kitano_artificial_2016,kramer_automated_2026,pilania_machine_2021,pyzer-knapp_accelerating_2022} \\
+\addlinespace[4pt]
+\cmidrule[0.2pt](lr){1-4}
+\addlinespace[4pt]
+\ThemeBadge{A.2}{Dynamics and~simulation} & Neural operators, simulation, physical constraints, and predictive~evaluation & 26 & \cite{raissi_physics-informed_2019,chen_neural_2018,rackauckas_universal_2021,lu_learning_2021,li_fourier_2021,kontolati_learning_2024,wang_latent_2024,hu_state-space_2026,long_deep_2026,li_transformer_2022,liu_kepler_2026,luan_ph-dreamer_2026,liu_towards_2026,song_pmno_2026,kim_eqgino_2026,lara_benitez_neural_2025,liu_adaptive_2026,sanchez-gonzalez_learning_2020,liu_cogent_2026,jia_physics-guided_2021,kurth_fourcastnet_2023,bodnar_foundation_2025,ai_fourier_2026,qu_cross-resolution_2026,kumar_critical_2026,takamoto_pdebench_2022} \\
+\addlinespace[4pt]
+\cmidrule[0.2pt](lr){1-4}
+\addlinespace[4pt]
+\ThemeBadge{A.3}{Equation~discovery} & Symbolic and sparse model discovery, identifiability, and equation~recovery & 31 & \cite{brunton_discovering_2016,rudy_data-driven_2017,messenger_weak_2021,messenger_weak_2021_supplement,kaheman_sindy-pi_2020,champion_data-driven_2019,lu_discovering_2022,xiangrui_kong_blade_2026,strouwen_bayesian_2026,kashiwamura_uncertainty-aware_2026,chowdhury_bayesian_2025,basiri_autosindy_2026,zhong_freeze_2026,ruan_discovering_2026,muratore_extracting_2026,li_bi-level_2025,xu_generative_2025,cranmer_discovering_2020,zhang_fast_2026,baig_symmetry-constrained_2026,dooley_data-driven_2026,naik_discovering_2022,massonis_distilling_2023,reinbold_robust_2021,jaberi_autorec_2027,gallo_dynamics_2026,shumaylov_when_2026,pan_recovering_2026,loman_structural_2026,maiwald_driving_2016,makke_interpretable_2024} \\
+\addlinespace[4pt]
+\cmidrule[0.2pt](lr){1-4}
+\addlinespace[4pt]
+\ThemeBadge{A.4}{Causality and~perturbations} & Causal representations, cellular~perturbations, generalization, and~transfer & 28 & \cite{scholkopf_toward_2021,chen_causal_2026,bellot_neural_2022,runge_inferring_2019,runge_detecting_2019,baumgartner_disentangling_2026,gnecco_causal_2021,liu_learning_2021,ilse_selecting_2021,weichwald_causality_2021,nilforoshan_zero-shot_2023,wu_doflow_2026,kugelgen_extrapolation_2026,jiang_learning_2026,gonzalez_combinatorial_2026,lorch_latent_2026,huang_harmonycell_2026,lotfollahi_predicting_2023,wenkel_txpert_2026,dong_causal_2023,miladinovic_silico_2025,nicol_spurious_2026,zhu_auc-pr_2025,mao_vcbench_2026,kim_pertreason_2026,li_probing_2025,shimakawa_extrapolative_2024,pesciullesi_transfer_2020} \\
+\addlinespace[4pt]
+\cmidrule[0.2pt](lr){1-4}
+\addlinespace[4pt]
+\ThemeBadge{A.5}{Digital~twins} & Referent-specific models, data assimilation, uncertainty, and decision~support & 17 & \cite{chung_physics-conforming_2027,makarov_twinweaver_2026,wang_twin-gpt_2024,ovaskainen_digital_2026,chen_continual_2026,kapteyn_probabilistic_2021,li_statistical_2024,andres_arcones_embedding_arxiv_2026,ma_bridging_2026,kapteyn_physics-based_2020,tezzele_adaptive_2026,thelen_comprehensive_2022_supplement,thelen_comprehensive_2022,fridkin_physics-informed_2026,corral-acero_digital_2020,donato_self-updating_2024,ritto_digital_2021} \\
+\addlinespace[4pt]
+\cmidrule[0.2pt](lr){1-4}
+\addlinespace[4pt]
+\ThemeBadge{A.6}{Autonomous experimentation} & Experiment selection, robotic laboratories, optimization, and feedback~execution & 31 & \cite{xu_self-driving_nodate,macleod_self-driving_2022,sheng_synthesizing_2026,kusne_--fly_2020,volk_alphaflow_2023,christensen_data-science_2021,deneault_toward_2021,li_autonomous_2020,liang_real-time_2025,burger_mobile_2020,macleod_self-driving_2020,gongora_bayesian_2020,langner_beyond_2020,dave_autonomous_2020,mekki-berrada_two-step_2021,szymanski_autonomous_2023,attia_closed-loop_2020,nikolaev_autonomy_2016,desai_autoscilab_2025,bai_dynamic_2024,yang_end--end_2026,roch_chemos_plos_2020,febba_autonomous_2026,jiang_self-evolving_2026,fei_agentic_2026,bulanadi_beyond_2026,harris_active_2025,wakabayashi_bayesian_2022,wang_labrobfail_2026,caramelli_networking_2018,slade_personalizing_2022} \\
+\addlinespace[4pt]
+\cmidrule[0.2pt](lr){1-4}
+\addlinespace[4pt]
+\ThemeBadge{A.7}{Molecular and biological~design} & Molecular representations, protein prediction, candidate design, and biological~testing & 21 & \cite{rapp_self-driving_2024,yang_active_2025,singh_generalized_2025,pandi_versatile_2022,amara_vivo_2013,merchant_scaling_2023,rosenbrock_machine-learned_2021,zheng_artificial_2021,grimsley_adaptive_2019,jumper_highly_2021,barrio-hernandez_clustering_2023,lin_language_2022,baek_accurate_2021,abramson_accurate_2024,dauparas_robust_2022,pacesa_one-shot_2025,yeh_novo_2023,bennett_improving_2023,gainza_novo_2023,anishchenko_novo_2021,madani_large_2023} \\
+\addlinespace[4pt]
+\cmidrule[0.2pt](lr){1-4}
+\addlinespace[4pt]
+\ThemeBadge{A.8}{Scientific~agents} & Scientific workflows, tool use, hypothesis revision, and computational~search & 15 & \cite{murphy_model_2026,guan_are_2026,elteto_atlas_2026,xia_sr-scientist_2026,zhao_evoscm_2026,ghareeb_multi-agent_2026,gottweis_accelerating_2026,king_automation_2009,williams_cheaper_2015,m_bran_augmenting_2024,boiko_autonomous_2023,lu_ai_2024,wei_ai_2025,romera-paredes_mathematical_2024,mankowitz_faster_2023} \\
+\midrule
+\textbf{Total} & Eight primary-theme groups & \textbf{177} & Complete corpus \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Note:} Each corpus record is listed once under a primary theme for navigation; individual studies often address multiple themes. These groupings do not replace the archived evidence classification or imply qualification under the criteria established in this study. The 22 additional contextual sources cited in the main text are outside this table and its denominator.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsection{Dynamics, simulation, and scientific constraints}
+
+One methodological strand develops representations and operators for scientific dynamics: physics-informed networks, neural ordinary differential equations, universal differential equations, DeepONet, and Fourier neural operators formulate forward and inverse mappings, alongside latent-space operators, state-space models, free-boundary solvers, and transformer operators. Together, these architectures supply the predictive building blocks that our framework distinguishes from full discovery-qualified systems.
+
+A complementary strand examines physical constraints and evaluation regimes for learned operators. Inductive biases, Hamiltonian structure, long-horizon rollout refinement, conservation laws, and geometric equivariance structure learned predictions across graph-based emulation, lake modeling, weather and Earth-system forecasting, turbine wakes, ocean downscaling, and geotechnical modeling, with PDEBench supplying a shared benchmark suite. Spanning these regimes requires evaluating physical consistency, extrapolation, and support boundaries separately rather than under a uniform discovery claim.
+
+\subsection{Equation discovery and model identification}
+
+Equation discovery treats the governing mathematical form of a system as an explicit target of inference. Sparse identification, weak and implicit formulations, coordinate learning, partial-observation methods, and Bayesian structure selection construct or rank dynamical equations, while basis generation, symbolic enumeration, latent-dynamics extraction, and symmetry-constrained program synthesis broaden the space of candidate mathematical expressions.
+
+Applications across liquid films, materials degradation, biological dynamics, experimental trajectories, and equivalent circuits ground equation search in concrete physical objects. Studies of attractor geometry, discoverability, identifiability bounds, structural identifiability, and profile-likelihood reduction characterize which candidate structures observations separate, alongside comparative methodological analyses of symbolic regression. Together, this body of work underpins our separation between fitting a compact equation and identifying a governing mechanism.
+
+\subsection{Causal inference, perturbations, and transfer}
+
+Causal representation learning and causal discovery formalize the structural assumptions linking observations, interventions, and out-of-distribution generalization---spanning imperfect physical priors, continuous-time graphical models, time-series causal inference, sparse attention, heavy-tailed noise, semantic representations, simulated interventions, distributional robustness, and interventional or counterfactual forecasting. Across these formulations, credible interpretation depends on specifying both the explicit intervention interface and its underlying identifying assumptions.
+
+Cellular perturbation studies model interventional responses via latent causal processes, causal graphs, diffusion models, knowledge graphs, optimal-transport identification, foundation perturbation models, and explicit extrapolation assumptions, while benchmark critiques examine shared-control confounding, biologically grounded metrics, out-of-benchmark transfer, and mechanistic reasoning. Parallel materials and molecular studies test out-of-distribution property prediction and transfer to experimental reactions, reinforcing the separation among predictive transfer, causal identification, and mechanistic explanation.
+
+\subsection{Digital twins, calibration, and decision support}
+
+Digital-twin studies couple an evolving model to a specific physical, biological, ecological, or clinical referent. Latent twins, clinical-trial and oncology twins, biodiversity forecasters, and adaptive controllers instantiate distinct choices of state, observation stream, and operational query, while probabilistic graphical twins, manufacturing twins, context-aware adaptation, and risk-aware planning formalize calibration and decision support. One bridge study uses temperature measurements to calibrate a thermal model and explicitly quantify model-form uncertainty~\cite{andres_arcones_embedding_arxiv_2026}.
+
+Foundational analyses of twinning architectures, uncertainty quantification, optimization, and physics-informed engineering frame applications across precision cardiology, furnace data assimilation, and structural damage detection. Across these settings, synchronizing and updating a referent-specific model remains distinct from validating a novel scientific discovery.
+
+\subsection{Autonomous experiments and laboratory feedback}
+
+Autonomous experimentation closes physical loops between experiment selection and returned measurements across polymers, multiobjective materials search, iterative synthesis, Bayesian active learning, fluidic chemistry, process optimization, additive manufacturing, cloud laboratories, real-time experiment--theory coupling, mobile robotic chemistry, thin films, mechanical structures, multicomponent photovoltaics, electrolytes, nanoparticles, inorganic phases, battery-charging protocols, and carbon-nanotube growth.
+
+Complementary work addresses laboratory execution, oversight, and failure recovery---spanning interpretable optical discovery, distributed multi-site laboratories, closed-loop experiment orchestration with ChemOS \cite{roch_chemos_plos_2020}, safety-constrained selection, protocol generation, laboratory reasoning, expert-in-the-loop feedback, robotic failure benchmarks, networked robots, and human-in-the-loop exoskeleton optimization. This operational diversity motivates separating target optimization, model revision, and hypothesis testing.
+
+\subsection{Molecular, protein, and biological design}
+
+Candidate design and biological experimentation connect learned representations to testable molecular or functional targets: protein fitness navigation, directed evolution, enzyme engineering, metabolic-pathway optimization, and mechanistic pathway modeling operate across biological scales, paralleled in chemistry and materials by crystal discovery, machine-learned interatomic potentials, quantum-chemical surrogates, and adaptive quantum-simulation protocols.
+
+Within structural biology, structure prediction, fold-space clustering, sequence language modeling, and biomolecular interaction prediction form a representational foundation that sequence design, de novo binder and enzyme design, surface-interaction learning, hallucination, and functional sequence generation couple to candidate synthesis---demonstrating why a predicted structure, a generated sequence, and an experimentally verified function constitute distinct scientific outputs.
+
+\subsection{Scientific agents, search, and hypothesis revision}
+
+Scientific agents coordinate model construction, experimental design, symbolic reasoning, and tool execution across mechanistic modeling, active theory learning, symbolic-regression agents, causal-model evolution, multi-agent discovery workflows, AI co-scientists, robot scientists, drug repurposing, chemical tool-use suites, autonomous chemical execution, and broader taxonomy studies of agentic science.
+
+Mathematical program search and reinforcement-learning algorithm discovery extend model-guided search to domains with exact computational verification. Across all eight thematic groups, discovery qualification beyond a candidate state and operator turns on the same four claim-level questions: what discovery object is proposed, what operation the model guides, what returning evidence updates, and how separated validation tests the resulting claim.
